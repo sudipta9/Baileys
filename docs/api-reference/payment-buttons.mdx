@@ -31,7 +31,7 @@ const code = makePixCode({ name: 'Loja Azul', key: 'pix@example.com', total: 499
 await sock.sendMessage(jid, { text: `Pix copia e cola:\n\n${code}` })
 ```
 
-<div className="ref-links">[Make a Pix code](/messaging/payment-buttons#make-a-pix-code) [Start with a regular button](/messaging/payment-buttons#start-with-a-regular-button) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/payment-buttons.ts#L70)</div>
+<div className="ref-links">[Make a Pix code](/messaging/payment-buttons#make-a-pix-code) [Start with a regular button](/messaging/payment-buttons#start-with-a-regular-button) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/payment-buttons.ts#L73)</div>
 
 ## Types
 
@@ -43,7 +43,7 @@ An amount of money in hundredths of the currency, as a whole number: `4990` is R
 type PaymentAmount = number
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L4)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L4)</div>
 
 ### PixKeyType
 
@@ -53,7 +53,7 @@ The kind of a Pix key. `EVP` is a random key.
 type PixKeyType = 'PHONE' | 'EMAIL' | 'CPF' | 'CNPJ' | 'EVP'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L7)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L7)</div>
 
 ### PixKey
 
@@ -71,7 +71,7 @@ A Pix key and the name of its owner.
   The kind of key.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L10)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L10)</div>
 
 ### PaymentAccountIdentifier
 
@@ -85,7 +85,7 @@ Another number that belongs to a [`PaymentAccount`](/api-reference/payment-butto
   The number.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L20)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L20)</div>
 
 ### PaymentAccountIdentifierType
 
@@ -112,7 +112,7 @@ type PaymentAccountIdentifierType =
   | (string & {})
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L28)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L28)</div>
 
 ### PaymentAccount
 
@@ -142,7 +142,7 @@ An account people can pay into: a bank account, a digital wallet, mobile money o
   Other numbers a payment needs.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L48)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L48)</div>
 
 ### PaymentMethod
 
@@ -178,11 +178,12 @@ type PaymentMethod =
   The last four digits of the card.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L64)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L64)</div>
 
 ### OrderStatus
 
-The state of an order.
+The state of an order. Android drops an update with `confirmed`, `delayed`, `out_for_delivery`, `failed` or
+`refunded`; only WhatsApp Web shows those.
 
 ```ts
 type OrderStatus =
@@ -202,7 +203,7 @@ type OrderStatus =
   | 'refunded'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L97)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L100)</div>
 
 ### OrderPaymentStatus
 
@@ -212,7 +213,7 @@ The state of a payment. `captured` means paid.
 type OrderPaymentStatus = 'pending' | 'captured' | 'failed'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L114)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L117)</div>
 
 ### PaymentOrderItem
 
@@ -234,7 +235,7 @@ A product or service in an order.
   Your ID for the item. Baileys makes one if you leave it out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L117)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L120)</div>
 
 ### PaymentOrder
 
@@ -264,7 +265,7 @@ What someone pays for.
   Defaults to `pending`.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L129)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L132)</div>
 
 ### PixKeyButton
 
@@ -282,7 +283,7 @@ type PixKeyButton = { note?: string; referenceId?: string; type: 'pix_key' } & P
   Your ID for this request. Baileys makes one if you leave it out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L145)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L148)</div>
 
 ### ReviewAndPayButton
 
@@ -320,7 +321,7 @@ Asks for a payment, with or without the items it is for.
   A note to show with the request.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L154)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L157)</div>
 
 ### OrderStatusButton
 
@@ -356,7 +357,7 @@ Updates an order you sent with `review_and_pay`.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L173)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L176)</div>
 
 ### PaymentRequestButton
 
@@ -383,7 +384,7 @@ until WhatsApp turns payment requests on for the recipient. A `cta_copy` or `cta
   The currency of `total`. Defaults to `BRL`, the only one for Pix and boleto.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L194)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L197)</div>
 
 ### PixCodeOptions
 
@@ -404,7 +405,7 @@ type PixCodeOptions = Pick<PixKey, 'name' | 'key'> & {
   The amount. Without it, people type the amount themselves.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L207)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L210)</div>
 
 ### PaymentReminderButton
 
@@ -451,7 +452,7 @@ and the date, so write them in `body` too.
   Whether the date has passed.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L218)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L221)</div>
 
 ### PaymentButton
 
@@ -466,4 +467,4 @@ type PaymentButton =
   | PaymentReminderButton
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L241)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Payment.ts#L244)</div>

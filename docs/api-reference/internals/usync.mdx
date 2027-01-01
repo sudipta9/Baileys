@@ -20,7 +20,7 @@ Whether to get phone numbers or LIDs.
 type USyncAddressingMode = 'pn' | 'lid'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L6)</div>
 
 ### KeyIndexData
 
@@ -38,7 +38,7 @@ The signed list of a user's devices.
   When a newer list is expected, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L6)</div>
 
 ### DeviceListData
 
@@ -56,7 +56,7 @@ One device.
   Whether it runs on Meta's servers.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L16)</div>
 
 ### ParsedDeviceInfo
 
@@ -70,7 +70,7 @@ A user's devices.
   The signed list.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L26)</div>
 
 ### DisappearingModeData
 
@@ -84,7 +84,7 @@ A user's default timer for new chats.
   When they set it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L5)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L5)</div>
 
 ### StatusData
 
@@ -106,7 +106,7 @@ A user's About text.
   Seconds the About lasts after `setAt`, missing when it doesn't expire or WhatsApp didn't say.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L5)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L5)</div>
 
 ### USyncQueryResultList
 
@@ -124,7 +124,7 @@ type USyncQueryResultList = { id: string; pn?: string; [protocol: string]: unkno
   Their phone number JID, if WhatsApp sent it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L16)</div>
 
 ### USyncProtocolError
 
@@ -142,7 +142,7 @@ Why the server didn't answer one protocol of a query.
   Seconds to wait before asking for this protocol again.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L25)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L25)</div>
 
 ### USyncQueryResult
 
@@ -164,7 +164,7 @@ WhatsApp's answer to a [`USyncQuery`](/api-reference/internals/usync#usyncquery)
   Seconds after which the server wants a protocol's data refreshed, by name.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L35)</div>
 
 ## Classes
 
@@ -178,7 +178,7 @@ new USyncContactProtocol(
 ): USyncContactProtocol
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L9)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L9)</div>
 
 <ResponseField name="name" type="string">
   The name of the protocol
@@ -196,7 +196,7 @@ Defines what goes inside the query part of a USyncQuery
 .getQueryElement(): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L18)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L18)</div>
 
 #### USyncContactProtocol.getUserElement
 
@@ -206,7 +206,7 @@ Defines what goes inside the user part of a USyncQuery
 .getUserElement(user: USyncUser): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L25)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L25)</div>
 
 #### USyncContactProtocol.parser
 
@@ -218,7 +218,7 @@ Parse the result of the query
 
 **Returns** Whatever the protocol is supposed to return
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L60)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncContactProtocol.ts#L60)</div>
 
 ### USyncDeviceProtocol
 
@@ -228,7 +228,7 @@ Asks WhatsApp for users' devices. Add it with `withDeviceProtocol()`.
 new USyncDeviceProtocol(): USyncDeviceProtocol
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L34)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L34)</div>
 
 <ResponseField name="name" type="string">
   The name of the protocol
@@ -242,7 +242,7 @@ Defines what goes inside the query part of a USyncQuery
 .getQueryElement(): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L37)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L37)</div>
 
 #### USyncDeviceProtocol.getUserElement
 
@@ -252,7 +252,7 @@ Defines what goes inside the user part of a USyncQuery
 .getUserElement(): BinaryNode | null
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L46)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L46)</div>
 
 #### USyncDeviceProtocol.parser
 
@@ -264,7 +264,7 @@ Parse the result of the query
 
 **Returns** Whatever the protocol is supposed to return
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L53)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDeviceProtocol.ts#L53)</div>
 
 ### USyncDisappearingModeProtocol
 
@@ -274,7 +274,7 @@ Asks WhatsApp for users' default timer for new chats. Add it with `withDisappear
 new USyncDisappearingModeProtocol(): USyncDisappearingModeProtocol
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L13)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L13)</div>
 
 <ResponseField name="name" type="string">
   The name of the protocol
@@ -288,7 +288,7 @@ Defines what goes inside the query part of a USyncQuery
 .getQueryElement(): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L16)</div>
 
 #### USyncDisappearingModeProtocol.getUserElement
 
@@ -298,7 +298,7 @@ Defines what goes inside the user part of a USyncQuery
 .getUserElement(): null
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L23)</div>
 
 #### USyncDisappearingModeProtocol.parser
 
@@ -310,7 +310,7 @@ Parse the result of the query
 
 **Returns** Whatever the protocol is supposed to return
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L27)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncDisappearingModeProtocol.ts#L27)</div>
 
 ### USyncStatusProtocol
 
@@ -320,7 +320,7 @@ Asks WhatsApp for users' About texts. Add it with `withStatusProtocol()`.
 new USyncStatusProtocol(): USyncStatusProtocol
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L17)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L17)</div>
 
 <ResponseField name="name" type="string">
   The name of the protocol
@@ -334,7 +334,7 @@ Defines what goes inside the query part of a USyncQuery
 .getQueryElement(): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L20)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L20)</div>
 
 #### USyncStatusProtocol.getUserElement
 
@@ -344,7 +344,7 @@ Defines what goes inside the user part of a USyncQuery
 .getUserElement(): null
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L27)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L27)</div>
 
 #### USyncStatusProtocol.parser
 
@@ -356,7 +356,7 @@ Parse the result of the query
 
 **Returns** Whatever the protocol is supposed to return
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L31)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncStatusProtocol.ts#L31)</div>
 
 ### USyncUsernameProtocol
 
@@ -366,7 +366,7 @@ Asks WhatsApp for users' usernames. Add it with `withUsernameProtocol()`.
 new USyncUsernameProtocol(): USyncUsernameProtocol
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L6)</div>
 
 <ResponseField name="name" type="string">
   The name of the protocol
@@ -380,7 +380,7 @@ Defines what goes inside the query part of a USyncQuery
 .getQueryElement(): BinaryNode
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L9)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L9)</div>
 
 #### USyncUsernameProtocol.getUserElement
 
@@ -390,7 +390,7 @@ Defines what goes inside the user part of a USyncQuery
 .getUserElement(user: USyncUser): BinaryNode | null
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L16)</div>
 
 #### USyncUsernameProtocol.parser
 
@@ -402,7 +402,7 @@ Parse the result of the query
 
 **Returns** Whatever the protocol is supposed to return
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L21)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/Protocols/USyncUsernameProtocol.ts#L21)</div>
 
 ### USyncQuery
 
@@ -413,7 +413,7 @@ A question to WhatsApp about some users, such as which devices they have. Send i
 new USyncQuery(): USyncQuery
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L50)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L50)</div>
 
 <ResponseField name="protocols" type="USyncQueryProtocol[]">
   What to ask.
@@ -445,7 +445,7 @@ Changes how to ask.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L73)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L73)</div>
 
 #### USyncQuery.withContext
 
@@ -461,7 +461,7 @@ Changes why you ask.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L84)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L84)</div>
 
 #### USyncQuery.withUser
 
@@ -477,7 +477,7 @@ Adds someone to ask about.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L95)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L95)</div>
 
 #### USyncQuery.parseUSyncQueryResult
 
@@ -495,7 +495,7 @@ Reads WhatsApp's answer.
 
 **Returns** the data, or `undefined` if the answer isn't a result
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L106)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L106)</div>
 
 #### USyncQuery.withDeviceProtocol
 
@@ -507,7 +507,7 @@ Asks for each user's devices, as `devices` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L181)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L181)</div>
 
 #### USyncQuery.withContactProtocol
 
@@ -523,7 +523,7 @@ Asks whether each user is on WhatsApp, as `contact` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L192)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L192)</div>
 
 #### USyncQuery.withStatusProtocol
 
@@ -535,7 +535,7 @@ Asks for each user's About text, as `status` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L202)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L202)</div>
 
 #### USyncQuery.withDisappearingModeProtocol
 
@@ -547,7 +547,7 @@ Asks for each user's default timer for new chats, as `disappearing_mode` in the 
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L212)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L212)</div>
 
 #### USyncQuery.withBotProfileProtocol
 
@@ -559,7 +559,7 @@ Asks for the profile of each bot, as `bot` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L222)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L222)</div>
 
 #### USyncQuery.withLIDProtocol
 
@@ -571,7 +571,7 @@ Asks for each user's LID, as `lid` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L232)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L232)</div>
 
 #### USyncQuery.withUsernameProtocol
 
@@ -583,7 +583,7 @@ Asks for each user's username, as `username` in the result.
 
 **Returns** the same query
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L242)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncQuery.ts#L242)</div>
 
 ### USyncUser
 
@@ -593,7 +593,7 @@ Someone to ask about in a [`USyncQuery`](/api-reference/internals/usync#usyncque
 new USyncUser(): USyncUser
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L2)</div>
 
 <ResponseField name="id" type="string">
   Their JID.
@@ -623,6 +623,10 @@ new USyncUser(): USyncUser
   Which persona of a bot to ask about.
 </ResponseField>
 
+<ResponseField name="tcToken" type="Uint8Array">
+  The privacy token they gave you.
+</ResponseField>
+
 #### USyncUser.withId
 
 Sets their JID.
@@ -637,7 +641,7 @@ Sets their JID.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L24)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L26)</div>
 
 #### USyncUser.withLid
 
@@ -653,7 +657,7 @@ Sets their LID.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L37)</div>
 
 #### USyncUser.withPhone
 
@@ -669,7 +673,7 @@ Sets their phone number.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L46)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L48)</div>
 
 #### USyncUser.withUsername
 
@@ -685,7 +689,7 @@ Sets their username.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L57)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L59)</div>
 
 #### USyncUser.withUsernameKey
 
@@ -701,7 +705,7 @@ Sets the PIN of their username.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L68)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L70)</div>
 
 #### USyncUser.withType
 
@@ -717,7 +721,7 @@ Sets how they are related to your contacts.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L79)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L81)</div>
 
 #### USyncUser.withPersonaId
 
@@ -733,4 +737,4 @@ Sets which persona of a bot to ask about.
 
 **Returns** the same user
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L90)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WAUSync/USyncUser.ts#L92)</div>

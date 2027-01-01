@@ -71,7 +71,7 @@ sock.upsertChatNote(jid: string, note: ChatNoteInput): Promise<string>
 const noteId = await sock.upsertChatNote(customerLid, { content: 'Prefers morning deliveries' })
 ```
 
-<div className="ref-links">[Notes about a customer](/features/business#notes-about-a-customer) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L33)</div>
+<div className="ref-links">[Notes about a customer](/features/business#notes-about-a-customer) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L33)</div>
 
 ### getBusinessProfile
 
@@ -95,7 +95,7 @@ if (profile) {
 }
 ```
 
-<div className="ref-links">[Business profile](/features/contacts#business-profile) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L42)</div>
+<div className="ref-links">[Business profile](/features/contacts#business-profile) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L42)</div>
 
 ### updateBussinesProfile
 
@@ -111,7 +111,7 @@ sock.updateBussinesProfile(args: UpdateBussinesProfileProps): Promise<BinaryNode
 
 **Returns** WhatsApp's raw answer
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L50)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L50)</div>
 
 ### updateBusinessProfile
 
@@ -144,7 +144,7 @@ await sock.updateBusinessProfile({
 })
 ```
 
-<div className="ref-links">[Update the business profile](/features/business#update-the-business-profile) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L58)</div>
+<div className="ref-links">[Update the business profile](/features/business#update-the-business-profile) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L58)</div>
 
 ### updateCoverPhoto
 
@@ -167,7 +167,7 @@ const coverId = await sock.updateCoverPhoto({ url: './cover.jpg' })
 await sock.removeCoverPhoto(String(coverId))
 ```
 
-<div className="ref-links">[Cover photo](/features/business#cover-photo) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L67)</div>
+<div className="ref-links">[Cover photo](/features/business#cover-photo) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L67)</div>
 
 ### removeCoverPhoto
 
@@ -188,7 +188,7 @@ const coverId = await sock.updateCoverPhoto({ url: './cover.jpg' })
 await sock.removeCoverPhoto(String(coverId))
 ```
 
-<div className="ref-links">[Cover photo](/features/business#cover-photo) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L75)</div>
+<div className="ref-links">[Cover photo](/features/business#cover-photo) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L75)</div>
 
 ### getCatalogProduct
 
@@ -218,7 +218,7 @@ const { collection, nextPageCursor: next } = await sock.getCollection(collection
 console.log(collection.name, collection.products.length, next)
 ```
 
-<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L84)</div>
+<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L84)</div>
 
 ### getCollection
 
@@ -248,7 +248,7 @@ const { collection, nextPageCursor: next } = await sock.getCollection(collection
 console.log(collection.name, collection.products.length, next)
 ```
 
-<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L93)</div>
+<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L93)</div>
 
 ### createCollection
 
@@ -280,7 +280,7 @@ sock.createCollection(
 const { id, reviewStatus } = await sock.createCollection('Breads', [product.id])
 ```
 
-<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L106)</div>
+<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L106)</div>
 
 ### updateCollection
 
@@ -312,7 +312,7 @@ sock.updateCollection(
 await sock.updateCollection(id, { name: 'Fresh breads', add: [otherProductId], remove: [product.id] })
 ```
 
-<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L120)</div>
+<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L120)</div>
 
 ### deleteCollections
 
@@ -337,7 +337,7 @@ sock.deleteCollections(
 await sock.deleteCollections([id])
 ```
 
-<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L128)</div>
+<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L128)</div>
 
 ### reorderCollections
 
@@ -355,7 +355,7 @@ sock.reorderCollections(moves: readonly CollectionMove[]): Promise<void>
 await sock.reorderCollections([{ id, fromIndex: 2, toIndex: 0 }])
 ```
 
-<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L135)</div>
+<div className="ref-links">[Manage your collections](/features/business#manage-your-collections) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L135)</div>
 
 ### setProductVisibility
 
@@ -378,7 +378,7 @@ await sock.setProductVisibility(product.id, false) // hide it
 await sock.setCartEnabled(false) // customers can't use the cart
 ```
 
-<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L143)</div>
+<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L143)</div>
 
 ### setCartEnabled
 
@@ -399,7 +399,7 @@ await sock.setProductVisibility(product.id, false) // hide it
 await sock.setCartEnabled(false) // customers can't use the cart
 ```
 
-<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L151)</div>
+<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L151)</div>
 
 ### refreshCart
 
@@ -429,7 +429,7 @@ for (const item of current) {
 }
 ```
 
-<div className="ref-links">[Check the cart before an order](/features/business#check-the-cart-before-an-order) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L160)</div>
+<div className="ref-links">[Check the cart before an order](/features/business#check-the-cart-before-an-order) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L160)</div>
 
 ### getCatalog
 
@@ -452,7 +452,7 @@ const { products, nextPageCursor } = await sock.getCatalog({ jid, limit: 20 })
 const next = await sock.getCatalog({ jid, limit: 20, cursor: nextPageCursor })
 ```
 
-<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L174)</div>
+<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L174)</div>
 
 ### getCollections
 
@@ -479,7 +479,7 @@ sock.getCollections(
 const { collections } = await sock.getCollections(businessJid)
 ```
 
-<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L183)</div>
+<div className="ref-links">[Read a catalog](/features/business#read-a-catalog) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L183)</div>
 
 ### getOrderDetails
 
@@ -511,7 +511,7 @@ sock.getOrderDetails(
 const { price, products } = await sock.getOrderDetails(order.orderId, order.token, order.sellerJid ?? undefined)
 ```
 
-<div className="ref-links">[Read an order](/features/business#read-an-order) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L193)</div>
+<div className="ref-links">[Read an order](/features/business#read-an-order) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L193)</div>
 
 ### productCreate
 
@@ -540,7 +540,7 @@ const product = await sock.productCreate({
 })
 ```
 
-<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L201)</div>
+<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L201)</div>
 
 ### productUpdate
 
@@ -570,7 +570,7 @@ await sock.productUpdate(product.id, {
 })
 ```
 
-<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L210)</div>
+<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L210)</div>
 
 ### productDelete
 
@@ -590,7 +590,7 @@ sock.productDelete(productIds: string[]): Promise<{ deleted: number }>
 const { deleted } = await sock.productDelete([product.id])
 ```
 
-<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L218)</div>
+<div className="ref-links">[Manage your products](/features/business#manage-your-products) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L218)</div>
 
 ### addLabel
 
@@ -612,7 +612,7 @@ sock.addLabel(jid: string, labels: LabelActionBody): Promise<void>
 await sock.addLabel('', { id: '12', name: 'Paid', color: 4 })
 ```
 
-<div className="ref-links">[Labels](/features/labels) [Create or edit a label](/features/labels#create-or-edit-a-label) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L227)</div>
+<div className="ref-links">[Labels](/features/labels) [Create or edit a label](/features/labels#create-or-edit-a-label) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L227)</div>
 
 ### reorderLabels
 
@@ -636,7 +636,7 @@ sock.reorderLabels(orderedIds: readonly number[]): Promise<void>
 if (order) await sock.reorderLabels([3, ...order.filter(id => id !== 3)])
 ```
 
-<div className="ref-links">[Change the order](/features/labels#change-the-order) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L239)</div>
+<div className="ref-links">[Change the order](/features/labels#change-the-order) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L239)</div>
 
 ### addChatLabel
 
@@ -662,7 +662,7 @@ await sock.addMessageLabel(chatJid, messageId, '12')
 await sock.removeMessageLabel(chatJid, messageId, '12')
 ```
 
-<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L247)</div>
+<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L247)</div>
 
 ### removeChatLabel
 
@@ -688,7 +688,7 @@ await sock.addMessageLabel(chatJid, messageId, '12')
 await sock.removeMessageLabel(chatJid, messageId, '12')
 ```
 
-<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L255)</div>
+<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L255)</div>
 
 ### addMessageLabel
 
@@ -718,7 +718,7 @@ await sock.addMessageLabel(chatJid, messageId, '12')
 await sock.removeMessageLabel(chatJid, messageId, '12')
 ```
 
-<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L264)</div>
+<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L264)</div>
 
 ### removeMessageLabel
 
@@ -752,7 +752,7 @@ await sock.addMessageLabel(chatJid, messageId, '12')
 await sock.removeMessageLabel(chatJid, messageId, '12')
 ```
 
-<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L273)</div>
+<div className="ref-links">[Label chats and messages](/features/labels#label-chats-and-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L273)</div>
 
 ### addOrEditQuickReply
 
@@ -775,7 +775,7 @@ await sock.addOrEditQuickReply({
 })
 ```
 
-<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L281)</div>
+<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L281)</div>
 
 ### removeQuickReply
 
@@ -793,7 +793,7 @@ sock.removeQuickReply(timestamp: string): Promise<void>
 await sock.removeQuickReply(timestamp)
 ```
 
-<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L288)</div>
+<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L288)</div>
 
 ### getAgents
 
@@ -811,7 +811,7 @@ const available = agents.filter(agent => !agent.deleted)
 const assigned = await sock.getChatAssignment(jid)
 ```
 
-<div className="ref-links">[Assign business chats](/features/chat-assignment) [Find an agent](/features/chat-assignment#find-an-agent) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L296)</div>
+<div className="ref-links">[Assign business chats](/features/chat-assignment) [Find an agent](/features/chat-assignment#find-an-agent) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L296)</div>
 
 ### getChatAssignment
 
@@ -833,7 +833,7 @@ const available = agents.filter(agent => !agent.deleted)
 const assigned = await sock.getChatAssignment(jid)
 ```
 
-<div className="ref-links">[Find an agent](/features/chat-assignment#find-an-agent) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L304)</div>
+<div className="ref-links">[Find an agent](/features/chat-assignment#find-an-agent) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L304)</div>
 
 ### getAssignedChats
 
@@ -857,7 +857,7 @@ if (agent) {
 }
 ```
 
-<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L312)</div>
+<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L312)</div>
 
 ### assignChat
 
@@ -883,7 +883,7 @@ if (agent) {
 }
 ```
 
-<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L320)</div>
+<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L320)</div>
 
 ### unassignChat
 
@@ -901,7 +901,7 @@ sock.unassignChat(jid: string): Promise<void>
 await sock.unassignChat(jid)
 ```
 
-<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L327)</div>
+<div className="ref-links">[Assign or transfer a chat](/features/chat-assignment#assign-or-transfer-a-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/business.ts#L327)</div>
 
 ## Types
 
@@ -989,7 +989,7 @@ A business's profile, from `getBusinessProfile()`.
   The business's address.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L126)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/index.ts#L126)</div>
 
 ### WABusinessHoursConfig
 
@@ -1011,7 +1011,7 @@ The opening hours of a business on one day.
   When it closes, in minutes after midnight.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L114)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/index.ts#L114)</div>
 
 ### BusinessServiceArea
 
@@ -1033,7 +1033,7 @@ An area served by a business, measured from a geographic center.
   Longitude of the center in degrees.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L10)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L10)</div>
 
 ### UpdateBusinessProfileProps
 
@@ -1093,7 +1093,7 @@ Fields to change on your own business profile.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L22)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L22)</div>
 
 ### ChatNoteInput
 
@@ -1111,7 +1111,7 @@ A private text note for one business chat.
   Original creation time in milliseconds. Defaults to now.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L62)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Bussines.ts#L62)</div>
 
 ### CatalogResult
 
@@ -1147,7 +1147,7 @@ WhatsApp's raw catalog answer. `getCatalog()` returns parsed products instead.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L4)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L4)</div>
 
 ### ProductCreateResult
 
@@ -1163,7 +1163,7 @@ WhatsApp's raw answer to a new product. `productCreate()` returns a [`Product`](
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L25)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L25)</div>
 
 ### CatalogStatus
 
@@ -1177,7 +1177,7 @@ The result of WhatsApp's review of a collection.
   Whether you can ask for another review.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L34)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L34)</div>
 
 ### CatalogCollection
 
@@ -1199,7 +1199,7 @@ A group of products in a catalog.
   The result of WhatsApp's review.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L42)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L42)</div>
 
 ### ProductAvailability
 
@@ -1209,7 +1209,7 @@ Whether a product can be bought. Baileys always reports `'in stock'`.
 type ProductAvailability = 'in stock'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L55)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L55)</div>
 
 ### ProductBase
 
@@ -1243,7 +1243,7 @@ What new and existing products have in common.
   Whether customers can't see the product.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L58)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L58)</div>
 
 ### ProductCreate
 
@@ -1264,7 +1264,7 @@ type ProductCreate = ProductBase & {
   The country the product comes from, as two letters. `undefined` for none.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L76)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L76)</div>
 
 ### ProductUpdate
 
@@ -1274,7 +1274,7 @@ The new version of a product for `productUpdate()`.
 type ProductUpdate = Omit<ProductCreate, 'originCountryCode'>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L84)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L84)</div>
 
 ### Product
 
@@ -1305,7 +1305,7 @@ type Product = ProductBase & {
   The result of WhatsApp's review, in `whatsapp`.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L87)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L87)</div>
 
 ### OrderPrice
 
@@ -1323,7 +1323,7 @@ What an order costs.
   The total times 1000: `6500` is 6.50.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L99)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L99)</div>
 
 ### OrderProduct
 
@@ -1361,7 +1361,7 @@ A product in an order.
   The price of one, times 1000: `6500` is 6.50.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L109)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L109)</div>
 
 ### OrderDetails
 
@@ -1379,7 +1379,7 @@ What a customer ordered, from `getOrderDetails()`.
   The products in it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L130)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L130)</div>
 
 ### CatalogCursor
 
@@ -1389,7 +1389,7 @@ Marks where the next page of a catalog starts.
 type CatalogCursor = string
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L140)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L140)</div>
 
 ### GetCatalogOptions
 
@@ -1407,7 +1407,7 @@ Which part of a catalog `getCatalog()` reads.
   The business. Your own catalog by default.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L143)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L143)</div>
 
 ### CollectionUpdate
 
@@ -1425,7 +1425,7 @@ Edits to the name or product membership of a collection.
   Product IDs to take out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L154)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L154)</div>
 
 ### CollectionMove
 
@@ -1443,7 +1443,7 @@ A collection's old and new positions in the list.
   Destination index.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L164)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L164)</div>
 
 ### CollectionResult
 
@@ -1457,7 +1457,7 @@ The collection ID and review status after a save.
   WhatsApp's review status.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L174)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L174)</div>
 
 ### ProductVariantProperty
 
@@ -1471,7 +1471,7 @@ A product option selected by a customer.
   The selected value.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L182)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L182)</div>
 
 ### RefreshedCart
 
@@ -1555,7 +1555,7 @@ Current cart values from WhatsApp. Amounts retain the server's precision.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L190)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Product.ts#L190)</div>
 
 ### Label
 
@@ -1597,7 +1597,7 @@ A label or list for sorting chats.
   The label's place among the others.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L4)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L4)</div>
 
 ### LabelActionBody
 
@@ -1631,7 +1631,7 @@ A label to create or change with `addLabel()`.
   Whether the list is active. Omitted on deletion.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L26)</div>
 
 ### LabelColor
 
@@ -1660,7 +1660,7 @@ The 20 colors a label can have.
 | `Color19` | `18` | Color 19 of 20. |
 | `Color20` | `19` | Color 20 of 20. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L44)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Label.ts#L44)</div>
 
 ### LabelAssociationType
 
@@ -1671,7 +1671,7 @@ What a label is on.
 | `Chat` | `'label_jid'` | The label is on a chat. |
 | `Message` | `'label_message'` | The label is on a message. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L2)</div>
 
 ### LabelAssociationTypes
 
@@ -1681,7 +1681,7 @@ The values of [`LabelAssociationType`](/api-reference/business#labelassociationt
 type LabelAssociationTypes = `${LabelAssociationType}`
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L10)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L10)</div>
 
 ### ChatLabelAssociation
 
@@ -1699,7 +1699,7 @@ A label on a chat.
   The label.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L13)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L13)</div>
 
 ### MessageLabelAssociation
 
@@ -1721,7 +1721,7 @@ A label on a message.
   The label.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L23)</div>
 
 ### LabelAssociation
 
@@ -1731,7 +1731,7 @@ A label on a chat or on a message.
 type LabelAssociation = ChatLabelAssociation | MessageLabelAssociation
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L35)</div>
 
 ### ChatLabelAssociationActionBody
 
@@ -1741,7 +1741,7 @@ Which label to put on a chat, or take off.
   The label.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L38)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L38)</div>
 
 ### MessageLabelAssociationActionBody
 
@@ -1755,7 +1755,7 @@ Which label to put on a message, or take off.
   The message.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L44)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LabelAssociation.ts#L44)</div>
 
 ### BusinessAgent
 
@@ -1781,7 +1781,7 @@ A device that can take responsibility for WhatsApp Business chats.
   Whether this device is the agent.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L2)</div>
 
 ### ChatAssignmentUpdate
 
@@ -1795,7 +1795,7 @@ A chat that was assigned to an agent, or lost its agent.
   An empty string clears the assignment.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L16)</div>
 
 ### BusinessAgentUpdate
 
@@ -1807,4 +1807,4 @@ Has everything in [`BusinessAgent`](/api-reference/business#businessagent), and:
   A hard removal drops the agent from getAgents().
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L24)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/BusinessAgent.ts#L24)</div>

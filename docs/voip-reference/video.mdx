@@ -19,7 +19,7 @@ function createVideoPlayer(options?: CreateVideoPlayerOptions): VideoPlayer
 const video = createVideoPlayer()
 ```
 
-<div className="ref-links">[Send video](/calls/video#send-video) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L278)</div>
+<div className="ref-links">[Send video](/calls/video#send-video) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L278)</div>
 
 ### createVideoResource()
 
@@ -45,7 +45,7 @@ createVideoResource('./clip.mp4', { width: 640, height: 360, inputArgs: ['-strea
 createVideoResource('testsrc=size=640x360:rate=15', { width: 640, height: 360, inputArgs: ['-f', 'lavfi'] })
 ```
 
-<div className="ref-links">[Video resources](/calls/video#video-resources) [Send video](/calls/video#send-video) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L455)</div>
+<div className="ref-links">[Video resources](/calls/video#video-resources) [Send video](/calls/video#send-video) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L455)</div>
 
 ### createVideoFileWriter()
 
@@ -63,7 +63,7 @@ function createVideoFileWriter(
 const recording = createVideoFileWriter(`${call.id}.mp4`, { fps: 15 })
 ```
 
-<div className="ref-links">[Receive video](/calls/video#receive-video) [Audio and video in a group call](/calls/group-calls#audio-and-video-in-a-group-call) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L502)</div>
+<div className="ref-links">[Receive video](/calls/video#receive-video) [Audio and video in a group call](/calls/group-calls#audio-and-video-in-a-group-call) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L502)</div>
 
 ## Classes
 
@@ -86,7 +86,7 @@ Extends `EventEmitter`.
 new VideoPlayer(options?: CreateVideoPlayerOptions): VideoPlayer
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L52)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L52)</div>
 
 <ResponseField name="state" type="VideoPlayerState">
   The status now, and what is playing
@@ -104,7 +104,7 @@ Starts `resource`, replacing whatever was playing.
 .play<T>(resource: VideoResource<T>): void
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L82)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L82)</div>
 
 #### VideoPlayer.pause
 
@@ -114,7 +114,7 @@ Pauses. Returns `false` when nothing is playing.
 .pause(): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L95)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L95)</div>
 
 #### VideoPlayer.unpause
 
@@ -124,7 +124,7 @@ Goes on after a pause. Returns `false` when the player is not paused.
 .unpause(): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L104)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L104)</div>
 
 #### VideoPlayer.stop
 
@@ -134,7 +134,7 @@ Stops and goes idle. Returns false when already idle.
 .stop(): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L120)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L120)</div>
 
 #### VideoPlayer.requestKeyframe
 
@@ -144,7 +144,7 @@ Asks the playing resource for an IDR. Returns false when it cannot produce one o
 .requestKeyframe(): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L128)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L128)</div>
 
 ### VideoResource
 
@@ -156,7 +156,7 @@ starts a fresh one at the next frame, whose first picture is an IDR with SPS and
 encoder finishes the frames it holds (`-tune zerolatency`, at most 2 in flight), so no frame is
 lost, and with at most 4 units queued the IDR is out within 6 frames of the request.
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L175)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L175)</div>
 
 <ResponseField name="metadata" type="T">
 
@@ -199,7 +199,7 @@ the resource cannot produce one on demand (`H264` input) or has ended.
 .requestKeyframe(): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L243)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L243)</div>
 
 ## Types
 
@@ -215,7 +215,7 @@ What a video player is doing.
 | `Paused` | `'paused'` | Paused by `pause()`. |
 | `AutoPaused` | `'autopaused'` | Paused because no call is subscribed (see `behaviors.noSubscriber`). |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L4)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L4)</div>
 
 ### VideoPlayerState
 
@@ -230,7 +230,7 @@ type VideoPlayerState =
     }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L16)</div>
 
 ### CreateVideoPlayerOptions
 
@@ -242,7 +242,7 @@ type CreateVideoPlayerOptions = {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video-player.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video-player.ts#L23)</div>
 
 ### VideoFrame
 
@@ -264,7 +264,7 @@ An access unit ready for the engine.
   Frame duration in 90 kHz ticks.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L15)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L15)</div>
 
 ### VideoStreamType
 
@@ -276,7 +276,7 @@ The kind of video you hand to `createVideoResource()`.
 | `Raw` | `'raw'` | Raw yuv420p frames of exactly `width` x `height`. Encoded with FFmpeg, nothing decoded. |
 | `H264` | `'h264'` | An H.264 Annex-B elementary stream that is already Constrained Baseline. Passed through as is, so `requestKeyframe()` cannot force an IDR. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L25)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L25)</div>
 
 ### CreateVideoResourceOptions
 
@@ -315,7 +315,7 @@ Options of `createVideoResource()`.
   Anything you want to find again in `resource.metadata`
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L37)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L37)</div>
 
 ### VideoFileWriterOptions
 
@@ -334,7 +334,7 @@ Options of `createVideoFileWriter()`.
   Extra FFmpeg output arguments, placed before the path.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L483)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L483)</div>
 
 ### VideoFileWriter
 
@@ -344,7 +344,7 @@ A writable for Annex-B video; `finished` settles once FFmpeg wrote the file.
 type VideoFileWriter = Writable & { finished: Promise<void> }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/video.ts#L496)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/video.ts#L496)</div>
 
 ## Constants
 

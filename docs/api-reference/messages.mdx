@@ -70,7 +70,7 @@ await sock.sendMessage(jid, { text: 'A reply' }, { quoted: message })
 await sock.sendMessage(jid, { image: { url: './photo.jpg' }, caption: 'A photo' })
 ```
 
-<div className="ref-links">[Send messages](/messaging/sending-messages) [Send a disappearing message](/messaging/disappearing-messages#send-a-disappearing-message) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L56)</div>
+<div className="ref-links">[Send messages](/messaging/sending-messages) [Send raw messages](/advanced/raw-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L56)</div>
 
 ### readMessages
 
@@ -101,7 +101,7 @@ sock.readMessages(
 await sock.readMessages([message.key])
 ```
 
-<div className="ref-links">[Receipts and read status](/messaging/receipts) [Mark messages as read](/messaging/receipts#mark-messages-as-read) [Mark a group status as seen](/features/broadcasts-stories#mark-a-group-status-as-seen) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L103)</div>
+<div className="ref-links">[Receipts and read status](/messaging/receipts) [Mark messages as read](/messaging/receipts#mark-messages-as-read) [Mark a group status as seen](/features/broadcasts-stories#mark-a-group-status-as-seen) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L103)</div>
 
 ### downloadMediaMessage
 
@@ -139,7 +139,7 @@ sock.downloadMediaMessage<Type extends 'buffer' | 'stream'>(
 const image = await sock.downloadMediaMessage(message, 'buffer', {})
 ```
 
-<div className="ref-links">[Download media](/messaging/downloading-media) [Read a sticker pack](/messaging/downloading-media#read-a-sticker-pack) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L156)</div>
+<div className="ref-links">[Download media](/messaging/downloading-media) [Read a sticker pack](/messaging/downloading-media#read-a-sticker-pack) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L156)</div>
 
 ### updateMediaMessage
 
@@ -162,7 +162,7 @@ sock.updateMediaMessage(message: WAMessage): Promise<WAMessage>
 await sock.updateMediaMessage(msg)
 ```
 
-<div className="ref-links">[Files that have expired](/messaging/downloading-media#files-that-have-expired) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L185)</div>
+<div className="ref-links">[Files that have expired](/messaging/downloading-media#files-that-have-expired) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L185)</div>
 
 ### star
 
@@ -188,7 +188,7 @@ sock.star(jid: string, messages: StarredMessageKey[], star: boolean): Promise<vo
 await sock.star(jid, [{ id: message.key.id!, fromMe: !!message.key.fromMe, participant: message.key.participant }], true)
 ```
 
-<div className="ref-links">[Star a message](/messaging/chat-management#star-a-message) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L89)</div>
+<div className="ref-links">[Star a message](/messaging/chat-management#star-a-message) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L89)</div>
 
 ### fetchMessageHistory
 
@@ -225,7 +225,7 @@ const requestId = await sock.fetchMessageHistory(
 )
 ```
 
-<div className="ref-links">[History sync](/concepts/history-sync) [Ask for older messages](/concepts/history-sync#ask-for-older-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L230)</div>
+<div className="ref-links">[History sync](/concepts/history-sync) [Ask for older messages](/concepts/history-sync#ask-for-older-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L230)</div>
 
 ### relayMessage
 
@@ -260,7 +260,7 @@ await sock.relayMessage(jid, content, {
 })
 ```
 
-<div className="ref-links">[Build and send a message yourself](/advanced/custom-functionality#build-and-send-a-message-yourself) [Wire details](/advanced/interactive-internals#wire-details) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L71)</div>
+<div className="ref-links">[Build and send a message yourself](/advanced/custom-functionality#build-and-send-a-message-yourself) [Wire details](/advanced/interactive-internals#wire-details) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L71)</div>
 
 ### unscheduleMessage
 
@@ -284,7 +284,7 @@ sock.unscheduleMessage(jid: string, key: WAMessageKey): Promise<void>
 await sock.unscheduleMessage(jid, sent!.key)
 ```
 
-<div className="ref-links">[Schedule a message](/messaging/sending-messages#schedule-a-message) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L80)</div>
+<div className="ref-links">[Schedule a message](/messaging/sending-messages#schedule-a-message) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L80)</div>
 
 ### markPlayed
 
@@ -302,7 +302,7 @@ sock.markPlayed(key: WAMessageKey): Promise<void>
 await sock.markPlayed(voiceNote.key)
 ```
 
-<div className="ref-links">[Receipts and read status](/messaging/receipts) [Mark a voice note as played](/messaging/receipts#mark-a-voice-note-as-played) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L111)</div>
+<div className="ref-links">[Receipts and read status](/messaging/receipts) [Mark a voice note as played](/messaging/receipts#mark-a-voice-note-as-played) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L111)</div>
 
 ### sendReceipts
 
@@ -321,7 +321,7 @@ sock.sendReceipts(keys: WAMessageKey[], type: MessageReceiptType): Promise<void>
   The kind of receipt; `undefined` means delivered
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L120)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L120)</div>
 
 ### sendReceipt
 
@@ -363,7 +363,7 @@ sock.sendReceipt(
 await sock.sendReceipt(groupJid, senderJid, [id1, id2], 'read')
 ```
 
-<div className="ref-links">[Send other receipt types](/messaging/receipts#send-other-receipt-types) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L132)</div>
+<div className="ref-links">[Send other receipt types](/messaging/receipts#send-other-receipt-types) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L132)</div>
 
 ### downloadContentFromMessage
 
@@ -395,7 +395,7 @@ sock.downloadContentFromMessage(
 const stream = await sock.downloadContentFromMessage(image, 'image')
 ```
 
-<div className="ref-links">[Download quoted media](/messaging/downloading-media#download-quoted-media) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L171)</div>
+<div className="ref-links">[Download quoted media](/messaging/downloading-media#download-quoted-media) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L171)</div>
 
 ### refreshMediaConn
 
@@ -411,7 +411,7 @@ sock.refreshMediaConn(forceGet?: boolean): Promise<MediaConnInfo>
 
 **Returns** the servers, the token and how long both last
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L203)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L203)</div>
 
 ### getMediaHost
 
@@ -423,7 +423,7 @@ sock.getMediaHost(): string
 
 **Returns** the host name
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L210)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L210)</div>
 
 ### getMediaUrl
 
@@ -439,7 +439,7 @@ sock.getMediaUrl(directPath: string): string
 
 **Returns** the full URL; the file behind it is still encrypted
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L218)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L218)</div>
 
 ### fetchRecentConversations
 
@@ -470,7 +470,7 @@ sock.fetchRecentConversations(
 await sock.fetchRecentConversations(10, 10)
 ```
 
-<div className="ref-links">[Ask for older messages](/concepts/history-sync#ask-for-older-messages) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L241)</div>
+<div className="ref-links">[Ask for older messages](/concepts/history-sync#ask-for-older-messages) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L241)</div>
 
 ### requestPlaceholderResend
 
@@ -500,7 +500,7 @@ if one is already pending
 await sock.requestPlaceholderResend(msg.key, msg)
 ```
 
-<div className="ref-links">[Ask your phone for a missing message](/concepts/message-delivery#ask-your-phone-for-a-missing-message) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L253)</div>
+<div className="ref-links">[Ask your phone for a missing message](/concepts/message-delivery#ask-your-phone-for-a-missing-message) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L253)</div>
 
 ### sendGroupHistory
 
@@ -546,7 +546,7 @@ const { bundle, notice, sharedMessageKeys } = await sock.sendGroupHistory(
 )
 ```
 
-<div className="ref-links">[Send history](/features/group-history#send-history) [Extra content in a bundle](/features/group-history#extra-content-in-a-bundle) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L269)</div>
+<div className="ref-links">[Send history](/features/group-history#send-history) [Extra content in a bundle](/features/group-history#extra-content-in-a-bundle) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L269)</div>
 
 ### importGroupHistoryBundle
 
@@ -569,7 +569,7 @@ sock.importGroupHistoryBundle(message: WAMessage): Promise<WAMessage[]>
 const imported = await sock.importGroupHistoryBundle(msg)
 ```
 
-<div className="ref-links">[Receive history](/features/group-history#receive-history) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L285)</div>
+<div className="ref-links">[Receive history](/features/group-history#receive-history) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L285)</div>
 
 ## Properties
 
@@ -595,7 +595,7 @@ A message to star or unstar.
   Who sent the message, in groups.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L22)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/messages.ts#L22)</div>
 
 ### SendGroupHistoryOptions
 
@@ -638,7 +638,7 @@ Options for `sock.sendGroupHistory`.
   They go into the bundle's poll add-option lists.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L926)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L1005)</div>
 
 ### SendGroupHistoryResult
 
@@ -662,4 +662,4 @@ Result of `sock.sendGroupHistory`.
   comments, the theme and poll add-option messages are not listed.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L959)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Message.ts#L1038)</div>

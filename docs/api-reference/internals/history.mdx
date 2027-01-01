@@ -76,7 +76,7 @@ function downloadHistory(
 
 **Throws** `Boom` 413 if the part unpacks beyond the limit
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L141)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L141)</div>
 
 ### processHistoryMessage()
 
@@ -108,7 +108,7 @@ function processHistoryMessage(
 
 **Returns** what `messaging-history.set` emits
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L211)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L211)</div>
 
 ### downloadAndProcessHistorySyncNotification()
 
@@ -158,7 +158,7 @@ function downloadAndProcessHistorySyncNotification(
 
 **Throws** `Boom` 413 if the part unpacks beyond the limit
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L325)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L325)</div>
 
 ### getHistoryMsg()
 
@@ -174,7 +174,7 @@ function getHistoryMsg(message: proto.IMessage): proto.Message.IHistorySyncNotif
 
 **Returns** the notification, or `undefined` if there is none
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L348)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L359)</div>
 
 ### encodePollAddOptionMessage()
 
@@ -190,7 +190,7 @@ function encodePollAddOptionMessage(message: PollAddOptionMessage): Buffer<Array
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L108)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L108)</div>
 
 ### buildPollAddOptionMessage()
 
@@ -232,7 +232,7 @@ function buildPollAddOptionMessage(
 
 **Throws** `Boom` 400 if the poll's ID or the text is missing
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L145)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L145)</div>
 
 ### getPollAddOptionMetaNode()
 
@@ -252,7 +252,7 @@ function getPollAddOptionMetaNode(
 
 **Returns** the node, or `undefined` if the message doesn't add an option
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L198)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L198)</div>
 
 ### decodePollAddOptionMessage()
 
@@ -268,7 +268,7 @@ function decodePollAddOptionMessage(bytes: Uint8Array): PollAddOptionMessage
 
 **Returns** the added option
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L219)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L219)</div>
 
 ### encodeGroupHistory()
 
@@ -284,7 +284,7 @@ function encodeGroupHistory(history: GroupHistory): Uint8Array
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L295)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L295)</div>
 
 ### decodeGroupHistory()
 
@@ -300,7 +300,7 @@ function decodeGroupHistory(bytes: Uint8Array): GroupHistory
 
 **Returns** the messages
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L335)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L335)</div>
 
 ### compressGroupHistory()
 
@@ -316,7 +316,7 @@ function compressGroupHistory(bytes: Uint8Array): NonSharedBuffer
 
 **Returns** the compressed bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L395)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L395)</div>
 
 ### decompressGroupHistory()
 
@@ -341,7 +341,7 @@ function decompressGroupHistory(
 
 **Throws** `Boom` 413 if it is larger
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L405)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L405)</div>
 
 ### isExpiredDisappearingMessage()
 
@@ -384,7 +384,7 @@ function isExpiredDisappearingMessage(
 
 **Returns** whether it has expired. `false` for a message that was kept
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L426)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L426)</div>
 
 ### isGroupHistoryShareableMessage()
 
@@ -411,7 +411,7 @@ function isGroupHistoryShareableMessage(
 
 **Returns** whether it can be shared. `false` for view-once media and group statuses
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L449)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L449)</div>
 
 ### selectOutOfWindowPinnedMessages()
 
@@ -448,7 +448,7 @@ function selectOutOfWindowPinnedMessages(
 
 **Returns** the messages to add
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L582)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L582)</div>
 
 ### buildPollAddOptionLists()
 
@@ -478,7 +478,7 @@ function buildPollAddOptionLists(
 
 **Returns** one list per poll
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L625)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L625)</div>
 
 ### toGroupHistoryWebMessageInfo()
 
@@ -496,7 +496,7 @@ function toGroupHistoryWebMessageInfo(msg: WAMessage): proto.IWebMessageInfo
 
 **Returns** the message for the bundle
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L705)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L705)</div>
 
 ### validateMessageHistoryBundle()
 
@@ -512,7 +512,7 @@ function validateMessageHistoryBundle(bundle: proto.Message.IMessageHistoryBundl
 
 **Throws** `Boom` 400 if something is missing or wrong
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L751)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L751)</div>
 
 ### validateMessageHistoryMetadata()
 
@@ -530,7 +530,7 @@ function validateMessageHistoryMetadata(
 
 **Throws** `Boom` 400 if something is missing or wrong
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L769)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L769)</div>
 
 ### isGroupHistoryReceiver()
 
@@ -553,7 +553,7 @@ function isGroupHistoryReceiver(
 
 **Returns** whether you are one of the receivers
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L802)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L802)</div>
 
 ### downloadGroupHistoryBundle()
 
@@ -578,7 +578,7 @@ function downloadGroupHistoryBundle(
 
 **Throws** `Boom` 400 if the bundle is invalid, or 413 if it is too large
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L815)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L815)</div>
 
 ### processGroupHistoryBundle()
 
@@ -615,7 +615,7 @@ function processGroupHistoryBundle(
 
 **Throws** `Boom` 400 if the bundle isn't from a group or has no sender
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L868)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L868)</div>
 
 ### generateGroupHistoryReportingTokens()
 
@@ -651,7 +651,7 @@ function generateGroupHistoryReportingTokens(
 
 **Returns** one entry per message
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1095)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1095)</div>
 
 ### buildGroupHistoryReportingNode()
 
@@ -669,7 +669,7 @@ function buildGroupHistoryReportingNode(
 
 **Returns** the node, or `undefined` if there are no tokens
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1141)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1141)</div>
 
 ## Types
 
@@ -687,7 +687,7 @@ type GroupHistoryMessage = proto.IWebMessageInfo & {
   An option that someone added to a poll. The generated protobuf types don't have this field yet.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L61)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L61)</div>
 
 ### GroupHistoryAssociatedMessageList
 
@@ -706,7 +706,7 @@ Messages that belong to another message, such as the options people added to a p
   How they belong to it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L70)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L70)</div>
 
 ### GroupHistory
 
@@ -733,7 +733,7 @@ protococktail does not ship this message yet, so it is coded by hand here.
   The message that set the chat's theme.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L83)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L83)</div>
 
 ### ProcessGroupHistoryOptions
 
@@ -751,7 +751,7 @@ Who you are, and what time it is.
   Unix seconds, defaults to now.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L843)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L843)</div>
 
 ### GroupHistoryReportingToken
 
@@ -769,7 +769,7 @@ One entry of a bundle's `<reporting>` node.
   The version of the token.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1054)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/group-history.ts#L1054)</div>
 
 ## Constants
 

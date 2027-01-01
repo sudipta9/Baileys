@@ -59,7 +59,7 @@ sock.chatModify(mod: ChatModification, jid: string): Promise<void>
 await sock.chatModify({ mute: Date.now() + 8 * 60 * 60 * 1000 }, jid)
 ```
 
-<div className="ref-links">[Manage chats](/messaging/chat-management) [Pin a chat](/messaging/chat-management#pin-a-chat) [Archive a chat](/messaging/chat-management#archive-a-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L40)</div>
+<div className="ref-links">[Manage chats](/messaging/chat-management) [Pin a chat](/messaging/chat-management#pin-a-chat) [Archive a chat](/messaging/chat-management#archive-a-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L40)</div>
 
 ### onWhatsApp
 
@@ -80,7 +80,7 @@ const [account] = (await sock.onWhatsApp('15551234567')) ?? []
 if (account) await sock.sendMessage(account.jid, { text: 'Hello!' })
 ```
 
-<div className="ref-links">[Check if a number is on WhatsApp](/features/contacts#check-if-a-number-is-on-whatsapp) [Build a JID from a phone number](/concepts/jids#build-a-jid-from-a-phone-number) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L88)</div>
+<div className="ref-links">[Check if a number is on WhatsApp](/features/contacts#check-if-a-number-is-on-whatsapp) [Build a JID from a phone number](/concepts/jids#build-a-jid-from-a-phone-number) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L88)</div>
 
 ### sendPresenceUpdate
 
@@ -103,7 +103,7 @@ sock.sendPresenceUpdate(type: WAPresence, toJid?: string): Promise<void>
 await sock.sendPresenceUpdate('composing', jid)
 ```
 
-<div className="ref-links">[Presence](/features/presence) [Show that you are typing](/features/presence#show-that-you-are-typing) [Keep notifications on your phone](/features/presence#keep-notifications-on-your-phone) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L66)</div>
+<div className="ref-links">[Presence](/features/presence) [Show that you are typing](/features/presence#show-that-you-are-typing) [Keep notifications on your phone](/features/presence#keep-notifications-on-your-phone) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L66)</div>
 
 ### presenceSubscribe
 
@@ -122,7 +122,7 @@ sock.presenceSubscribe(toJid: string): Promise<void>
 await sock.presenceSubscribe(jid)
 ```
 
-<div className="ref-links">[See who is online or typing](/features/presence#see-who-is-online-or-typing) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L74)</div>
+<div className="ref-links">[See who is online or typing](/features/presence#see-who-is-online-or-typing) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L74)</div>
 
 ### profilePictureUrl
 
@@ -156,7 +156,7 @@ sock.profilePictureUrl(
 const ppLowRes = await sock.profilePictureUrl(jid)
 ```
 
-<div className="ref-links">[Profile picture](/features/contacts#profile-picture) [Follow changes](/features/contacts#follow-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L99)</div>
+<div className="ref-links">[Profile picture](/features/contacts#profile-picture) [Follow changes](/features/contacts#follow-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L99)</div>
 
 ### fetchStatus
 
@@ -177,7 +177,7 @@ const [user] = (await sock.fetchStatus(jid)) ?? []
 console.log(user?.status) // { status: 'Hello World!', setAt: 2026-12-22T10:00:00.000Z }
 ```
 
-<div className="ref-links">[About text](/features/contacts#about-text) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L107)</div>
+<div className="ref-links">[About text](/features/contacts#about-text) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L107)</div>
 
 ### setFavorites
 
@@ -201,7 +201,7 @@ sock.setFavorites(orderedJids: readonly string[]): Promise<void>
 if (favorites) await sock.setFavorites([...favorites, jid])
 ```
 
-<div className="ref-links">[Favorite chats](/messaging/chat-management#favorite-chats) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L51)</div>
+<div className="ref-links">[Favorite chats](/messaging/chat-management#favorite-chats) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L51)</div>
 
 ### fetchDisappearingDuration
 
@@ -227,7 +227,7 @@ for (const entry of list ?? []) {
 }
 ```
 
-<div className="ref-links">[Look up someone's default](/messaging/disappearing-messages#look-up-someones-default) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L116)</div>
+<div className="ref-links">[Look up someone's default](/messaging/disappearing-messages#look-up-someones-default) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L116)</div>
 
 ### fetchUsernames
 
@@ -249,7 +249,7 @@ sock.fetchUsernames(
 const usernames = await sock.fetchUsernames(lid)
 ```
 
-<div className="ref-links">[WhatsApp usernames](/features/usernames) [Usernames of other users](/features/usernames#usernames-of-other-users) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L125)</div>
+<div className="ref-links">[WhatsApp usernames](/features/usernames) [Usernames of other users](/features/usernames#usernames-of-other-users) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L125)</div>
 
 ### resolveUsername
 
@@ -283,7 +283,7 @@ the username
 const result = await sock.resolveUsername('@jane.doe', { key: '4821' })
 ```
 
-<div className="ref-links">[Find an account by username](/features/usernames#find-an-account-by-username) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L135)</div>
+<div className="ref-links">[Find an account by username](/features/usernames#find-an-account-by-username) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L135)</div>
 
 ### getKnownUsername
 
@@ -299,7 +299,7 @@ sock.getKnownUsername(jid: string): string | undefined
 
 **Returns** the username without `@`, or `undefined` if it isn't known
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L143)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L143)</div>
 
 ### addOrEditContact
 
@@ -328,7 +328,7 @@ await sock.addOrEditContact('1234@s.whatsapp.net', {
 })
 ```
 
-<div className="ref-links">[Save a contact](/features/contacts#save-a-contact) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L151)</div>
+<div className="ref-links">[Save a contact](/features/contacts#save-a-contact) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L151)</div>
 
 ### removeContact
 
@@ -346,7 +346,7 @@ sock.removeContact(jid: string): Promise<void>
 await sock.removeContact('1234@s.whatsapp.net')
 ```
 
-<div className="ref-links">[Save a contact](/features/contacts#save-a-contact) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L158)</div>
+<div className="ref-links">[Save a contact](/features/contacts#save-a-contact) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L158)</div>
 
 ### fetchBlocklist
 
@@ -363,7 +363,7 @@ const response = await sock.fetchBlocklist()
 console.log(response)
 ```
 
-<div className="ref-links">[Fetch your block list](/features/privacy#fetch-your-block-list) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L165)</div>
+<div className="ref-links">[Fetch your block list](/features/privacy#fetch-your-block-list) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L165)</div>
 
 ### updateBlockStatus
 
@@ -388,7 +388,7 @@ await sock.updateBlockStatus(jid, 'block')   // Block user
 await sock.updateBlockStatus(jid, 'unblock') // Unblock user
 ```
 
-<div className="ref-links">[Block and unblock users](/features/privacy#block-and-unblock-users) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L175)</div>
+<div className="ref-links">[Block and unblock users](/features/privacy#block-and-unblock-users) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L175)</div>
 
 ### reportChat
 
@@ -416,7 +416,7 @@ sock.reportChat(jid: string, options: ReportChatOptions): Promise<ReportChatResu
 const { reportId } = await sock.reportChat(message.key.remoteJid!, { messages: [message] })
 ```
 
-<div className="ref-links">[Report a chat](/features/privacy#report-a-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L193)</div>
+<div className="ref-links">[Report a chat](/features/privacy#report-a-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L193)</div>
 
 ### getBotListV2
 
@@ -432,7 +432,7 @@ sock.getBotListV2(): Promise<BotListInfo[]>
 const bots = await sock.getBotListV2()
 ```
 
-<div className="ref-links">[Look up AI bots](/messaging/meta-ai#look-up-ai-bots) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L200)</div>
+<div className="ref-links">[Look up AI bots](/messaging/meta-ai#look-up-ai-bots) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L200)</div>
 
 ## Functions
 
@@ -458,7 +458,7 @@ function getChatThemeChange(
 
 **Returns** the change, or `undefined` if the message has none that phones would apply
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/chat-theme.ts#L215)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/chat-theme.ts#L215)</div>
 
 ## Types
 
@@ -635,7 +635,7 @@ type ChatModification =
   Whether to share recent messages by default when you add members. Groups only.
 </ResponseField>
 
-<div className="ref-links">[Manage chats](/messaging/chat-management) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L156)</div>
+<div className="ref-links">[Manage chats](/messaging/chat-management) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L156)</div>
 
 ### LastMessageList
 
@@ -646,7 +646,7 @@ don't leave any out in between. The newest message alone is enough.
 type LastMessageList = MinimalMessage[] | proto.SyncActionValue.ISyncActionMessageRange
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L149)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L149)</div>
 
 ### Chat
 
@@ -668,7 +668,7 @@ type Chat = proto.IConversation & {
   When the last message of the chat arrived, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L120)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L120)</div>
 
 ### ChatUpdate
 
@@ -683,7 +683,7 @@ type ChatUpdate = Partial<
 >
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L131)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L131)</div>
 
 ### Contact
 
@@ -726,7 +726,7 @@ Someone you know on WhatsApp, or a member of a group.
   The contact's About text.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L2)</div>
 
 ### ContactNumberChange
 
@@ -752,7 +752,7 @@ Someone changed their phone number.
   When WhatsApp sent this, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L29)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L29)</div>
 
 ### ContactLidChange
 
@@ -766,7 +766,7 @@ Someone got a new LID.
   The LID they have now.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L43)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Contact.ts#L43)</div>
 
 ### OnWhatsAppResult
 
@@ -784,7 +784,7 @@ An account found on WhatsApp.
   The account's LID, when WhatsApp gives it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L7)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/chats.ts#L7)</div>
 
 ### WAPresence
 
@@ -794,7 +794,7 @@ What someone is doing in a chat, or whether they are online.
 type WAPresence = 'unavailable' | 'available' | 'composing' | 'recording' | 'paused'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L59)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L59)</div>
 
 ### PresenceData
 
@@ -812,7 +812,7 @@ What someone is doing in a chat.
   How many members of the group are online.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L78)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L78)</div>
 
 ### ReportChatOptions
 
@@ -828,7 +828,7 @@ What a report of a chat contains.
   The name of the group. Baileys looks it up if you leave it out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L300)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L300)</div>
 
 ### ReportChatResult
 
@@ -838,7 +838,7 @@ WhatsApp's answer to a report.
   WhatsApp's ID of the report. Missing if WhatsApp gave none.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L312)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L312)</div>
 
 ### ResolvedUsername
 
@@ -862,7 +862,7 @@ type ResolvedUsername = { lid: string; username: string } | { keyRequired: true 
   The account has a username key, and it was missing or wrong.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L55)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L55)</div>
 
 ### ChatThemeColorScheme
 
@@ -880,7 +880,7 @@ type ChatThemeColorScheme =
   | (string & {})
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L29)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L29)</div>
 
 ### ChatThemeColorPair
 
@@ -894,7 +894,7 @@ One color for the light theme of the app and one for its dark theme, as `'#RRGGB
   The color when the app uses its dark theme.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L39)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L39)</div>
 
 ### ChatThemeDefaultWallpaper
 
@@ -908,7 +908,7 @@ The standard wallpaper.
   Whether to draw the small WhatsApp pictures on it. Phones draw them if you leave this out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L47)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L47)</div>
 
 ### ChatThemeSolidWallpaper
 
@@ -930,7 +930,7 @@ A wallpaper in one color.
   The color of the small pictures. Phones pick one that fits the background if you leave this out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L55)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L55)</div>
 
 ### ChatThemeStockWallpaper
 
@@ -948,7 +948,7 @@ One of the pictures that come with WhatsApp.
   How much to darken the picture, from 0 to 1.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L67)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L67)</div>
 
 ### ChatThemeAnimatedWallpaper
 
@@ -966,7 +966,7 @@ One of the moving wallpapers that come with WhatsApp.
   How much to darken the wallpaper, from 0 to 1.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L77)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L77)</div>
 
 ### ChatThemeCustomWallpaperUpload
 
@@ -984,7 +984,7 @@ Your own picture as the wallpaper. Baileys uploads it.
   How much to darken the picture, from 0 to 1.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L87)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L87)</div>
 
 ### ChatThemeCustomWallpaper
 
@@ -1002,7 +1002,7 @@ A picture someone uploaded as the wallpaper.
   How much the picture is darkened, from 0 to 1.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L97)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L97)</div>
 
 ### ChatThemeOptions
 
@@ -1025,7 +1025,7 @@ as it is in the chat.
   ```
 </ResponseField>
 
-<div className="ref-links">[Chat themes](/messaging/chat-themes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L112)</div>
+<div className="ref-links">[Chat themes](/messaging/chat-themes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L112)</div>
 
 ### ChatTheme
 
@@ -1060,7 +1060,7 @@ A theme someone set in a chat. Whichever of the two is missing was not changed.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L125)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L125)</div>
 
 ### ChatThemeChange
 
@@ -1086,4 +1086,4 @@ A change of the theme everyone in a chat sees. The `chat-theme.update` event car
   The other JID of the author: the phone number for a LID, or the LID for a phone number.
 </ResponseField>
 
-<div className="ref-links">[Chat themes](/messaging/chat-themes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L147)</div>
+<div className="ref-links">[Chat themes](/messaging/chat-themes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/ChatTheme.ts#L147)</div>

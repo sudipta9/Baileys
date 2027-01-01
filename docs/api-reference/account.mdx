@@ -58,7 +58,7 @@ sock.updateProfileName(name: string): Promise<void>
 await sock.updateProfileName('My name')
 ```
 
-<div className="ref-links">[Name](/features/profile#name) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L27)</div>
+<div className="ref-links">[Name](/features/profile#name) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L27)</div>
 
 ### updateProfileStatus
 
@@ -98,7 +98,7 @@ await sock.updateProfileStatus('Hello World!')
 await sock.updateProfileStatus('At the beach', { emoji: '🏖️', duration: 86400 })
 ```
 
-<div className="ref-links">[About](/features/profile#about) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L36)</div>
+<div className="ref-links">[About](/features/profile#about) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L36)</div>
 
 ### updateProfilePicture
 
@@ -138,7 +138,7 @@ sock.updateProfilePicture(
 await sock.updateProfilePicture(sock.user!.id, { url: './me.jpg' })
 ```
 
-<div className="ref-links">[Change the group picture](/features/groups#change-the-group-picture) [Picture](/features/profile#picture) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L50)</div>
+<div className="ref-links">[Change the group picture](/features/groups#change-the-group-picture) [Picture](/features/profile#picture) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L50)</div>
 
 ### removeProfilePicture
 
@@ -158,7 +158,7 @@ await sock.updateProfilePicture(groupJid, { url: './group.jpg' })
 await sock.removeProfilePicture(groupJid)
 ```
 
-<div className="ref-links">[Change the group picture](/features/groups#change-the-group-picture) [Picture](/features/profile#picture) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L61)</div>
+<div className="ref-links">[Change the group picture](/features/groups#change-the-group-picture) [Picture](/features/profile#picture) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L61)</div>
 
 ### getUsername
 
@@ -175,7 +175,7 @@ const { username, state, key } = await sock.getUsername()
 // state is 'ACTIVE', 'RESERVED' or null
 ```
 
-<div className="ref-links">[WhatsApp usernames](/features/usernames) [Get your username](/features/usernames#get-your-username) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L69)</div>
+<div className="ref-links">[WhatsApp usernames](/features/usernames) [Get your username](/features/usernames#get-your-username) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L69)</div>
 
 ### setUsername
 
@@ -197,7 +197,7 @@ await sock.setUsername('jane.doe')
 await sock.removeUsername()
 ```
 
-<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Errors](/features/usernames#errors) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L77)</div>
+<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Errors](/features/usernames#errors) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L77)</div>
 
 ### removeUsername
 
@@ -213,7 +213,7 @@ await sock.setUsername('jane.doe')
 await sock.removeUsername()
 ```
 
-<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L80)</div>
+<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L80)</div>
 
 ### checkUsernameAvailability
 
@@ -235,7 +235,7 @@ sock.checkUsernameAvailability(username: string): Promise<UsernameAvailability>
 const { available, suggestions } = await sock.checkUsernameAvailability('jane.doe')
 ```
 
-<div className="ref-links">[Check availability](/features/usernames#check-availability) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L89)</div>
+<div className="ref-links">[Check availability](/features/usernames#check-availability) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L89)</div>
 
 ### setUsernameKey
 
@@ -257,7 +257,7 @@ await sock.setUsernameKey('4821')
 await sock.removeUsernameKey()
 ```
 
-<div className="ref-links">[Set or remove a username key](/features/usernames#set-or-remove-a-username-key) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L97)</div>
+<div className="ref-links">[Set or remove a username key](/features/usernames#set-or-remove-a-username-key) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L97)</div>
 
 ### removeUsernameKey
 
@@ -273,7 +273,7 @@ await sock.setUsernameKey('4821')
 await sock.removeUsernameKey()
 ```
 
-<div className="ref-links">[Set or remove a username key](/features/usernames#set-or-remove-a-username-key) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L100)</div>
+<div className="ref-links">[Set or remove a username key](/features/usernames#set-or-remove-a-username-key) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L100)</div>
 
 ### fetchPrivacySettings
 
@@ -295,7 +295,7 @@ const privacySettings = await sock.fetchPrivacySettings(true)
 console.log(privacySettings.last, privacySettings.online, privacySettings.readreceipts)
 ```
 
-<div className="ref-links">[Fetch all privacy settings](/features/privacy#fetch-all-privacy-settings) [Send other receipt types](/messaging/receipts#send-other-receipt-types) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L109)</div>
+<div className="ref-links">[Fetch all privacy settings](/features/privacy#fetch-all-privacy-settings) [Send other receipt types](/messaging/receipts#send-other-receipt-types) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L109)</div>
 
 ### fetchPrivacyExceptions
 
@@ -320,7 +320,7 @@ const { users } = await sock.fetchPrivacyExceptions('last')
 console.log(users.map(user => user.id))
 ```
 
-<div className="ref-links">[Exclude people from a setting](/features/privacy#exclude-people-from-a-setting) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L125)</div>
+<div className="ref-links">[Exclude people from a setting](/features/privacy#exclude-people-from-a-setting) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L125)</div>
 
 ### updatePrivacyExceptions
 
@@ -364,7 +364,7 @@ const current = await sock.fetchPrivacyExceptions('profile')
 await sock.updatePrivacyExceptions(current, { add: ['12345678901@s.whatsapp.net'] })
 ```
 
-<div className="ref-links">[Exclude people from a setting](/features/privacy#exclude-people-from-a-setting) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L143)</div>
+<div className="ref-links">[Exclude people from a setting](/features/privacy#exclude-people-from-a-setting) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L143)</div>
 
 ### updateLastSeenPrivacy
 
@@ -383,7 +383,7 @@ const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateLastSeenPrivacy(value)
 ```
 
-<div className="ref-links">[Update last seen privacy](/features/privacy#update-last-seen-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L153)</div>
+<div className="ref-links">[Update last seen privacy](/features/privacy#update-last-seen-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L153)</div>
 
 ### updateOnlinePrivacy
 
@@ -402,7 +402,7 @@ const value = 'all' // 'match_last_seen'
 await sock.updateOnlinePrivacy(value)
 ```
 
-<div className="ref-links">[Update online privacy](/features/privacy#update-online-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L160)</div>
+<div className="ref-links">[Update online privacy](/features/privacy#update-online-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L160)</div>
 
 ### updateProfilePicturePrivacy
 
@@ -421,7 +421,7 @@ const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateProfilePicturePrivacy(value)
 ```
 
-<div className="ref-links">[Update profile picture privacy](/features/privacy#update-profile-picture-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L167)</div>
+<div className="ref-links">[Update profile picture privacy](/features/privacy#update-profile-picture-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L167)</div>
 
 ### updateStatusPrivacy
 
@@ -440,7 +440,7 @@ const value = 'all' // 'contacts' | 'contact_blacklist' | 'none'
 await sock.updateStatusPrivacy(value)
 ```
 
-<div className="ref-links">[Update about privacy](/features/privacy#update-about-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L174)</div>
+<div className="ref-links">[Update about privacy](/features/privacy#update-about-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L174)</div>
 
 ### updateReadReceiptsPrivacy
 
@@ -459,7 +459,7 @@ const value = 'all' // 'none'
 await sock.updateReadReceiptsPrivacy(value)
 ```
 
-<div className="ref-links">[Update read receipts privacy](/features/privacy#update-read-receipts-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L181)</div>
+<div className="ref-links">[Update read receipts privacy](/features/privacy#update-read-receipts-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L181)</div>
 
 ### updateGroupsAddPrivacy
 
@@ -478,7 +478,7 @@ const value = 'all' // 'contacts' | 'contact_blacklist'
 await sock.updateGroupsAddPrivacy(value)
 ```
 
-<div className="ref-links">[Update groups add privacy](/features/privacy#update-groups-add-privacy) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L188)</div>
+<div className="ref-links">[Update groups add privacy](/features/privacy#update-groups-add-privacy) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L188)</div>
 
 ### updateCallPrivacy
 
@@ -496,7 +496,7 @@ sock.updateCallPrivacy(value: WAPrivacyCallValue): Promise<void>
 await sock.updateCallPrivacy('known') // or 'all'
 ```
 
-<div className="ref-links">[Update who can call you](/features/privacy#update-who-can-call-you) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L195)</div>
+<div className="ref-links">[Update who can call you](/features/privacy#update-who-can-call-you) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L195)</div>
 
 ### updateMessagesPrivacy
 
@@ -514,7 +514,7 @@ sock.updateMessagesPrivacy(value: WAPrivacyMessagesValue): Promise<void>
 await sock.updateMessagesPrivacy('contacts') // or 'all'
 ```
 
-<div className="ref-links">[Update who can message you](/features/privacy#update-who-can-message-you) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L202)</div>
+<div className="ref-links">[Update who can message you](/features/privacy#update-who-can-message-you) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L202)</div>
 
 ### updateDisableLinkPreviewsPrivacy
 
@@ -533,7 +533,7 @@ sock.updateDisableLinkPreviewsPrivacy(isPreviewsDisabled: boolean): Promise<void
 await sock.updateDisableLinkPreviewsPrivacy(true)
 ```
 
-<div className="ref-links">[Disable link previews](/features/privacy#disable-link-previews) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L210)</div>
+<div className="ref-links">[Disable link previews](/features/privacy#disable-link-previews) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L210)</div>
 
 ### updateStatusMute
 
@@ -559,7 +559,7 @@ sock.ev.on('status-mute.update', ({ id, idAlt, muted }) => {
 await sock.updateStatusMute('1234@s.whatsapp.net', true) // false to unmute
 ```
 
-<div className="ref-links">[Mute someone's Status updates](/features/broadcasts-stories#mute-someones-status-updates) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L218)</div>
+<div className="ref-links">[Mute someone's Status updates](/features/broadcasts-stories#mute-someones-status-updates) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L218)</div>
 
 ### updateStatusAudience
 
@@ -593,7 +593,7 @@ await sock.updateStatusAudience({
 })
 ```
 
-<div className="ref-links">[Status and broadcast lists](/features/broadcasts-stories) [Change your lists](/features/broadcasts-stories#change-your-lists) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L231)</div>
+<div className="ref-links">[Status and broadcast lists](/features/broadcasts-stories) [Change your lists](/features/broadcasts-stories#change-your-lists) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L231)</div>
 
 ### updateDefaultDisappearingMode
 
@@ -612,7 +612,7 @@ const ephemeral = 86400
 await sock.updateDefaultDisappearingMode(ephemeral)
 ```
 
-<div className="ref-links">[Set the default for new chats](/messaging/disappearing-messages#set-the-default-for-new-chats) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L238)</div>
+<div className="ref-links">[Set the default for new chats](/messaging/disappearing-messages#set-the-default-for-new-chats) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L238)</div>
 
 ### fetchDefaultDisappearingMode
 
@@ -633,7 +633,7 @@ const { duration, timestamp } = await sock.fetchDefaultDisappearingMode()
 console.log('timer in seconds:', duration, 'set at:', timestamp)
 ```
 
-<div className="ref-links">[Set the default for new chats](/messaging/disappearing-messages#set-the-default-for-new-chats) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L246)</div>
+<div className="ref-links">[Set the default for new chats](/messaging/disappearing-messages#set-the-default-for-new-chats) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L246)</div>
 
 ### fetchAccountDisclosures
 
@@ -652,7 +652,7 @@ for (const notice of await sock.fetchAccountDisclosures()) {
 }
 ```
 
-<div className="ref-links">[Read notices from WhatsApp](/features/privacy#read-notices-from-whatsapp) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L254)</div>
+<div className="ref-links">[Read notices from WhatsApp](/features/privacy#read-notices-from-whatsapp) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/account.ts#L254)</div>
 
 ## Functions
 
@@ -677,7 +677,7 @@ validateUsername(normalizeUsername('@jane.doe')) // undefined
 validateUsername('my.whatsapp') // 'INVALID_WORD'
 ```
 
-<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L43)</div>
+<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L43)</div>
 
 ### normalizeUsername()
 
@@ -700,7 +700,7 @@ validateUsername(normalizeUsername('@jane.doe')) // undefined
 validateUsername('my.whatsapp') // 'INVALID_WORD'
 ```
 
-<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L88)</div>
+<div className="ref-links">[Set or remove your username](/features/usernames#set-or-remove-your-username) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L88)</div>
 
 ### resolveStatusAudience()
 
@@ -735,7 +735,7 @@ const statusJidList = resolveStatusAudience(audience, {
 })
 ```
 
-<div className="ref-links">[Post to the audience from your settings](/features/broadcasts-stories#post-to-the-audience-from-your-settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/status-audience.ts#L86)</div>
+<div className="ref-links">[Post to the audience from your settings](/features/broadcasts-stories#post-to-the-audience-from-your-settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/status-audience.ts#L86)</div>
 
 ## Types
 
@@ -754,7 +754,7 @@ type UsernameValidationError =
   | 'INVALID_WORD'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L28)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L28)</div>
 
 ### UsernameErrorCode
 
@@ -769,7 +769,7 @@ Baileys puts them on the thrown `Boom` as `output.statusCode`.
 | `KEY_REQUESTOR_RATE_LIMITED` | `42901` | You tried too many username keys. |
 | `KEY_REQUESTEE_RATE_LIMITED` | `42902` | People tried too many keys for this username. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L26)</div>
 
 ### StatusAudienceOptions
 
@@ -795,7 +795,7 @@ Local inputs for previewing a status audience. No contacts are fetched.
   Limit the result to these people. An empty list allows nobody.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/status-audience.ts#L64)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/status-audience.ts#L64)</div>
 
 ### UsernameState
 
@@ -805,7 +805,7 @@ Local inputs for previewing a status audience. No contacts are fetched.
 type UsernameState = 'ACTIVE' | 'RESERVED'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L2)</div>
 
 ### UsernameInfo
 
@@ -823,7 +823,7 @@ Your own username, from `getUsername()`.
   The username key (PIN) people need to start a chat with you by username.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L5)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L5)</div>
 
 ### UsernameAvailability
 
@@ -837,7 +837,7 @@ Whether a username is free, from `checkUsernameAvailability()`.
   Similar usernames that are free.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L15)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L15)</div>
 
 ### UsernameUpdate
 
@@ -852,7 +852,7 @@ A username learned for a user. `username: null` means the user removed it;
   The username without `@`.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L43)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Username.ts#L43)</div>
 
 ### PrivacyExceptions
 
@@ -874,7 +874,7 @@ The people "My contacts except…" leaves out for one privacy setting.
   WhatsApp's name for this version of the list. Missing if the list was never set.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L38)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L38)</div>
 
 ### PrivacyExceptionUser
 
@@ -896,7 +896,7 @@ Someone a privacy setting leaves out.
   The person's username, if WhatsApp gave it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L26)</div>
 
 ### WAPrivacyExceptionCategory
 
@@ -907,7 +907,7 @@ who can add you to groups (`'groupadd'`).
 type WAPrivacyExceptionCategory = 'last' | 'profile' | 'status' | 'groupadd'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L23)</div>
 
 ### WAPrivacyValue
 
@@ -917,7 +917,7 @@ Who can see something: everyone, your contacts, your contacts except some, or no
 type WAPrivacyValue = 'all' | 'contacts' | 'contact_blacklist' | 'none'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L11)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L11)</div>
 
 ### WAPrivacyOnlineValue
 
@@ -927,7 +927,7 @@ Who sees when you are online: everyone, or the people who see your last seen.
 type WAPrivacyOnlineValue = 'all' | 'match_last_seen'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L14)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L14)</div>
 
 ### WAPrivacyGroupAddValue
 
@@ -937,7 +937,7 @@ Who can add you to groups. `'contact_blacklist'` means your contacts except the 
 type WAPrivacyGroupAddValue = 'all' | 'contacts' | 'contact_blacklist'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L17)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L17)</div>
 
 ### WAPrivacyCallValue
 
@@ -947,7 +947,7 @@ Who can call you: everyone, or only people you know.
 type WAPrivacyCallValue = 'all' | 'known'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L53)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L53)</div>
 
 ### WAPrivacyMessagesValue
 
@@ -957,7 +957,7 @@ Who can start a chat with you: everyone, or only your contacts.
 type WAPrivacyMessagesValue = 'all' | 'contacts'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L56)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L56)</div>
 
 ### WAReadReceiptsValue
 
@@ -967,7 +967,7 @@ Whether read receipts (blue ticks) are on.
 type WAReadReceiptsValue = 'all' | 'none'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L50)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Chat.ts#L50)</div>
 
 ### AccountNoticeStage
 
@@ -981,7 +981,7 @@ WhatsApp's own names for how far a notice got, as numbers. Other values are poss
 | `OK` | `155` | The person answered OK. |
 | `SOFT_OPT_IN` | `160` | The person agreed for now and can still change it. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L2)</div>
 
 ### AccountNotice
 
@@ -1008,7 +1008,7 @@ A notice from WhatsApp to the account, such as new terms, whose state changed on
   When the state changed, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L16)</div>
 
 ### AccountDisclosure
 
@@ -1034,4 +1034,4 @@ A notice that applies to the account, from `fetchAccountDisclosures()`.
   When the state last changed, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L33)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/AccountNotice.ts#L33)</div>

@@ -61,7 +61,7 @@ const channel = await sock.newsletterCreate('Release notes', 'Updates about our 
 console.log(channel.id) // 1234567890@newsletter
 ```
 
-<div className="ref-links">[Create a channel](/features/newsletters#create-a-channel) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L21)</div>
+<div className="ref-links">[Create a channel](/features/newsletters#create-a-channel) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L21)</div>
 
 ### newsletterMetadata
 
@@ -88,7 +88,7 @@ sock.newsletterMetadata(
 const channel = await sock.newsletterMetadata('invite', 'https://whatsapp.com/channel/<code>')
 ```
 
-<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L35)</div>
+<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L35)</div>
 
 ### newsletterFollow
 
@@ -111,7 +111,7 @@ await sock.newsletterMute(channelJid)
 await sock.newsletterUnmute(channelJid)
 ```
 
-<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L51)</div>
+<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L51)</div>
 
 ### newsletterUnfollow
 
@@ -134,7 +134,7 @@ await sock.newsletterMute(channelJid)
 await sock.newsletterUnmute(channelJid)
 ```
 
-<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L59)</div>
+<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L59)</div>
 
 ### newsletterFetchMessages
 
@@ -180,7 +180,7 @@ const latest = await sock.newsletterFetchMessages(channelJid, 20)
 const older = await sock.newsletterFetchMessages(channelJid, 20, undefined, undefined, oldestServerId)
 ```
 
-<div className="ref-links">[Fetch posts](/features/newsletters#fetch-posts) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L142)</div>
+<div className="ref-links">[Fetch posts](/features/newsletters#fetch-posts) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L142)</div>
 
 ### newsletterReactMessage
 
@@ -212,7 +212,7 @@ await sock.newsletterReactMessage(channelJid, serverId, '👍')
 await sock.newsletterReactMessage(channelJid, serverId)
 ```
 
-<div className="ref-links">[React to a post](/features/newsletters#react-to-a-post) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L128)</div>
+<div className="ref-links">[React to a post](/features/newsletters#react-to-a-post) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L128)</div>
 
 ### newsletterSubscribers
 
@@ -233,7 +233,7 @@ const { subscribers } = await sock.newsletterSubscribers(channelJid)
 const admins = await sock.newsletterAdminCount(channelJid)
 ```
 
-<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L43)</div>
+<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L43)</div>
 
 ### newsletterMute
 
@@ -256,7 +256,7 @@ await sock.newsletterMute(channelJid)
 await sock.newsletterUnmute(channelJid)
 ```
 
-<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L67)</div>
+<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L67)</div>
 
 ### newsletterUnmute
 
@@ -279,7 +279,7 @@ await sock.newsletterMute(channelJid)
 await sock.newsletterUnmute(channelJid)
 ```
 
-<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L75)</div>
+<div className="ref-links">[Follow, unfollow and mute](/features/newsletters#follow-unfollow-and-mute) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L75)</div>
 
 ### newsletterUpdate
 
@@ -303,7 +303,7 @@ sock.newsletterUpdate(jid: string, updates: NewsletterUpdate): Promise<unknown>
 await sock.newsletterUpdate(channelJid, { name: 'New name', description: 'New description' })
 ```
 
-<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L84)</div>
+<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L84)</div>
 
 ### newsletterUpdateName
 
@@ -327,7 +327,7 @@ sock.newsletterUpdateName(jid: string, name: string): Promise<unknown>
 await sock.newsletterUpdateName(channelJid, 'New name')
 ```
 
-<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L93)</div>
+<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L93)</div>
 
 ### newsletterUpdateDescription
 
@@ -351,7 +351,7 @@ sock.newsletterUpdateDescription(jid: string, description: string): Promise<unkn
 await sock.newsletterUpdateDescription(channelJid, 'New description')
 ```
 
-<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L102)</div>
+<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L102)</div>
 
 ### newsletterUpdatePicture
 
@@ -375,7 +375,7 @@ sock.newsletterUpdatePicture(jid: string, content: WAMediaUpload): Promise<unkno
 await sock.newsletterUpdatePicture(channelJid, { url: './logo.png' })
 ```
 
-<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L111)</div>
+<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L111)</div>
 
 ### newsletterRemovePicture
 
@@ -395,7 +395,7 @@ sock.newsletterRemovePicture(jid: string): Promise<unknown>
 await sock.newsletterRemovePicture(channelJid)
 ```
 
-<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L119)</div>
+<div className="ref-links">[Update a channel you own](/features/newsletters#update-a-channel-you-own) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L119)</div>
 
 ### subscribeNewsletterUpdates
 
@@ -417,7 +417,7 @@ const sub = await sock.subscribeNewsletterUpdates(channelJid)
 console.log('live updates for', sub?.duration)
 ```
 
-<div className="ref-links">[Live updates](/features/newsletters#live-updates) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L157)</div>
+<div className="ref-links">[Live updates](/features/newsletters#live-updates) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L157)</div>
 
 ### newsletterAdminCount
 
@@ -438,7 +438,7 @@ const { subscribers } = await sock.newsletterSubscribers(channelJid)
 const admins = await sock.newsletterAdminCount(channelJid)
 ```
 
-<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L165)</div>
+<div className="ref-links">[Read channel metadata](/features/newsletters#read-channel-metadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L165)</div>
 
 ### newsletterAdminCapabilities
 
@@ -459,7 +459,7 @@ for (const [jid, names] of Object.entries(capabilities)) {
 }
 ```
 
-<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L182)</div>
+<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L182)</div>
 
 ### newsletterChangeOwner
 
@@ -483,7 +483,7 @@ await sock.newsletterDemote(channelJid, adminJid)
 await sock.newsletterDelete(channelJid)
 ```
 
-<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L190)</div>
+<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L190)</div>
 
 ### newsletterDemote
 
@@ -507,7 +507,7 @@ await sock.newsletterDemote(channelJid, adminJid)
 await sock.newsletterDelete(channelJid)
 ```
 
-<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L198)</div>
+<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L198)</div>
 
 ### newsletterDelete
 
@@ -527,7 +527,7 @@ await sock.newsletterDemote(channelJid, adminJid)
 await sock.newsletterDelete(channelJid)
 ```
 
-<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L205)</div>
+<div className="ref-links">[Admins and ownership](/features/newsletters#admins-and-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/newsletters.ts#L205)</div>
 
 ## Types
 
@@ -712,7 +712,7 @@ Everything about a channel.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Channels](/features/newsletters) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L289)</div>
+<div className="ref-links">[Channels](/features/newsletters) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L289)</div>
 
 ### NewsletterUpdate
 
@@ -730,7 +730,7 @@ What to change about a channel with `newsletterUpdate()`.
   The new picture as base64 JPEG. An empty string removes it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L199)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L199)</div>
 
 ### NewsletterViewRole
 
@@ -740,7 +740,7 @@ Your role in a channel. `'GUEST'` means you don't follow it.
 type NewsletterViewRole = 'ADMIN' | 'GUEST' | 'OWNER' | 'SUBSCRIBER'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L283)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L283)</div>
 
 ### NewsletterCreateResponse
 
@@ -830,4 +830,4 @@ WhatsApp's raw answer to a new channel.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L208)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Mex.ts#L208)</div>

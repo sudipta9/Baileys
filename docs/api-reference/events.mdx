@@ -101,7 +101,7 @@ sock.ev.on('messages.upsert', (event) => {})
   `'notify'` for messages that arrive while you are online, `'append'` for your own and those you missed offline.
 </ResponseField>
 
-<div className="ref-links">[See the Status of others](/features/broadcasts-stories#see-the-status-of-others) [Mark messages as read](/messaging/receipts#mark-messages-as-read) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L254)</div>
+<div className="ref-links">[See the Status of others](/features/broadcasts-stories#see-the-status-of-others) [Mark messages as read](/messaging/receipts#mark-messages-as-read) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L254)</div>
 
 ### connection.update
 
@@ -181,7 +181,7 @@ It carries the changed fields of [`ConnectionState`](/api-reference/connection#c
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[No QR code appears](/troubleshooting#no-qr-code-appears) [Login failures](/concepts/connection#login-failures) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L118)</div>
+<div className="ref-links">[No QR code appears](/troubleshooting#no-qr-code-appears) [Login failures](/concepts/connection#login-failures) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L118)</div>
 
 ### creds.update
 
@@ -193,7 +193,7 @@ sock.ev.on('creds.update', (update: Partial<AuthenticationCreds>) => {})
 
 It carries the changed fields of [`AuthenticationCreds`](/api-reference/auth-state#authenticationcreds).
 
-<div className="ref-links">[Many accounts in one file](/authentication/session-management#many-accounts-in-one-file) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L120)</div>
+<div className="ref-links">[Many accounts in one file](/authentication/session-management#many-accounts-in-one-file) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L120)</div>
 
 ### messages.update
 
@@ -215,7 +215,7 @@ Each item is a [`WAMessageUpdate`](/api-reference/received-messages#wamessageupd
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[If the message doesn't arrive](/messaging/payment-buttons#if-the-message-doesnt-arrive) [When someone edits](/messaging/message-actions#when-someone-edits) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L229)</div>
+<div className="ref-links">[If the message doesn't arrive](/messaging/payment-buttons#if-the-message-doesnt-arrive) [When someone edits](/messaging/message-actions#when-someone-edits) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L229)</div>
 
 ### messages.reaction
 
@@ -233,7 +233,7 @@ sock.ev.on('messages.reaction', (items) => {})
   The reaction. `reaction.key` tells who reacted, and an empty `text` means it was removed.
 </ResponseField>
 
-<div className="ref-links">[Read reactions](/messaging/message-actions#read-reactions) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L263)</div>
+<div className="ref-links">[Read reactions](/messaging/message-actions#read-reactions) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L263)</div>
 
 ### messages.delete
 
@@ -246,7 +246,7 @@ sock.ev.on(
 )
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L218)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L218)</div>
 
 ### message-receipt.update
 
@@ -268,7 +268,7 @@ Each item is a [`MessageUserReceiptUpdate`](/api-reference/received-messages#mes
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Follow a message you sent](/messaging/receipts#follow-a-message-you-sent) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L271)</div>
+<div className="ref-links">[Follow a message you sent](/messaging/receipts#follow-a-message-you-sent) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L271)</div>
 
 ### messages.media-update
 
@@ -300,7 +300,7 @@ sock.ev.on('messages.media-update', (items) => {})
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L236)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L236)</div>
 
 ### groups.upsert
 
@@ -312,7 +312,7 @@ sock.ev.on('groups.upsert', (items: GroupMetadata[]) => {})
 
 Each item is a [`GroupMetadata`](/api-reference/groups#groupmetadata).
 
-<div className="ref-links">[When members change](/features/groups#when-members-change) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L274)</div>
+<div className="ref-links">[When members change](/features/groups#when-members-change) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L274)</div>
 
 ### groups.update
 
@@ -324,7 +324,7 @@ sock.ev.on('groups.update', (items: Partial<GroupMetadata>[]) => {})
 
 Each item is the changed fields of [`GroupMetadata`](/api-reference/groups#groupmetadata).
 
-<div className="ref-links">[Who can share history](/features/group-history#who-can-share-history) [When members change](/features/groups#when-members-change) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L276)</div>
+<div className="ref-links">[Who can share history](/features/group-history#who-can-share-history) [When members change](/features/groups#when-members-change) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L276)</div>
 
 ### group-participants.update
 
@@ -339,7 +339,7 @@ sock.ev.on('group-participants.update', (event) => {})
 </ResponseField>
 
 <ResponseField name="author" type="string" required>
-  Who made the change.
+  Who made the change. Missing if WhatsApp names nobody. How members joined is in their `reason`.
 </ResponseField>
 
 <ResponseField name="authorPn" type="string">
@@ -358,7 +358,7 @@ sock.ev.on('group-participants.update', (event) => {})
   The members it is about.
 </ResponseField>
 
-<div className="ref-links">[When members change](/features/groups#when-members-change) [cachedGroupMetadata](/concepts/message-delivery#cachedgroupmetadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L359)</div>
+<div className="ref-links">[When members change](/features/groups#when-members-change) [cachedGroupMetadata](/concepts/message-delivery#cachedgroupmetadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L359)</div>
 
 ### group.join-request
 
@@ -412,7 +412,7 @@ sock.ev.on('group.join-request', (event) => {})
   Whether WhatsApp asks clients to hide the system message.
 </ResponseField>
 
-<div className="ref-links">[Turn join approval on or off](/features/group-invites#turn-join-approval-on-or-off) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L390)</div>
+<div className="ref-links">[Turn join approval on or off](/features/group-invites#turn-join-approval-on-or-off) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L390)</div>
 
 ### chats.upsert
 
@@ -424,7 +424,7 @@ sock.ev.on('chats.upsert', (items: Chat[]) => {})
 
 Each item is a [`Chat`](/api-reference/chats#chat).
 
-<div className="ref-links">[Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L182)</div>
+<div className="ref-links">[Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L182)</div>
 
 ### chats.update
 
@@ -436,7 +436,7 @@ sock.ev.on('chats.update', (items: ChatUpdate[]) => {})
 
 Each item is a [`ChatUpdate`](/api-reference/chats#chatupdate).
 
-<div className="ref-links">[Share history by default](/features/group-history#share-history-by-default) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L184)</div>
+<div className="ref-links">[Share history by default](/features/group-history#share-history-by-default) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L184)</div>
 
 ### chats.delete
 
@@ -446,7 +446,7 @@ Chats were deleted. Carries their JIDs.
 sock.ev.on('chats.delete', (items: string[]) => {})
 ```
 
-<div className="ref-links">[Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L188)</div>
+<div className="ref-links">[Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L188)</div>
 
 ### contacts.upsert
 
@@ -497,7 +497,7 @@ Each item is a [`Contact`](/api-reference/chats#contact).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Follow changes](/features/contacts#follow-changes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L198)</div>
+<div className="ref-links">[Follow changes](/features/contacts#follow-changes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L198)</div>
 
 ### contacts.update
 
@@ -548,7 +548,7 @@ Each item is the changed fields of [`Contact`](/api-reference/chats#contact).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Usernames of other users](/features/usernames#usernames-of-other-users) [Follow changes](/features/contacts#follow-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L200)</div>
+<div className="ref-links">[Usernames of other users](/features/usernames#usernames-of-other-users) [Follow changes](/features/contacts#follow-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L200)</div>
 
 ### presence.update
 
@@ -566,7 +566,7 @@ sock.ev.on('presence.update', (event) => {})
   What each person is doing, by JID. A one-to-one chat has one entry.
 </ResponseField>
 
-<div className="ref-links">[See who is online or typing](/features/presence#see-who-is-online-or-typing) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L190)</div>
+<div className="ref-links">[See who is online or typing](/features/presence#see-who-is-online-or-typing) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L190)</div>
 
 ### call
 
@@ -624,7 +624,7 @@ Each item is a [`WACallEvent`](/api-reference/calls#wacallevent).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Reject incoming calls](/calls/call-events#reject-incoming-calls) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L461)</div>
+<div className="ref-links">[Reject incoming calls](/calls/call-events#reject-incoming-calls) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L461)</div>
 
 ### messaging-history.set
 
@@ -678,7 +678,7 @@ sock.ev.on('messaging-history.set', (event) => {})
   The kind of sync the chunk is part of.
 </ResponseField>
 
-<div className="ref-links">[Statuses from before you linked](/features/broadcasts-stories#statuses-from-before-you-linked) [History sync](/concepts/history-sync) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L122)</div>
+<div className="ref-links">[Statuses from before you linked](/features/broadcasts-stories#statuses-from-before-you-linked) [History sync](/concepts/history-sync) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L122)</div>
 
 ### messaging-history.status
 
@@ -701,7 +701,7 @@ sock.ev.on('messaging-history.status', (event) => {})
   Which sync phase this status refers to.
 </ResponseField>
 
-<div className="ref-links">[Follow the progress](/concepts/history-sync#follow-the-progress) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L170)</div>
+<div className="ref-links">[Follow the progress](/concepts/history-sync#follow-the-progress) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L170)</div>
 
 ### messaging-history.error
 
@@ -731,7 +731,7 @@ sock.ev.on('messaging-history.error', (event) => {})
   Kind of history requested by the phone.
 </ResponseField>
 
-<div className="ref-links">[When a part is missing](/concepts/history-sync#when-a-part-is-missing) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L157)</div>
+<div className="ref-links">[When a part is missing](/concepts/history-sync#when-a-part-is-missing) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L157)</div>
 
 ### lid-mapping.update
 
@@ -753,7 +753,7 @@ It carries a [`LIDMapping`](/api-reference/jids#lidmapping).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L186)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L186)</div>
 
 ### blocklist.set
 
@@ -767,7 +767,7 @@ sock.ev.on('blocklist.set', (event) => {})
   The JIDs.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L448)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L448)</div>
 
 ### blocklist.update
 
@@ -785,7 +785,7 @@ sock.ev.on('blocklist.update', (event) => {})
   `'add'` when you blocked them, `'remove'` when you unblocked them.
 </ResponseField>
 
-<div className="ref-links">[Fetch your block list](/features/privacy#fetch-your-block-list) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L453)</div>
+<div className="ref-links">[Fetch your block list](/features/privacy#fetch-your-block-list) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L453)</div>
 
 ### newsletter.reaction
 
@@ -821,7 +821,7 @@ sock.ev.on('newsletter.reaction', (event) => {})
   The post's ID on the server.
 </ResponseField>
 
-<div className="ref-links">[Channel events](/features/newsletters#channel-events) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L473)</div>
+<div className="ref-links">[Channel events](/features/newsletters#channel-events) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L473)</div>
 
 ### newsletter.view
 
@@ -843,7 +843,7 @@ sock.ev.on('newsletter.view', (event) => {})
   The post's ID on the server.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L491)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L491)</div>
 
 ### labels.edit
 
@@ -893,7 +893,7 @@ It carries a [`Label`](/api-reference/business#label).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Label events](/features/labels#label-events) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L463)</div>
+<div className="ref-links">[Label events](/features/labels#label-events) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L463)</div>
 
 ### labels.association
 
@@ -911,7 +911,7 @@ sock.ev.on('labels.association', (event) => {})
   `'add'` when it was put on, `'remove'` when it was taken off.
 </ResponseField>
 
-<div className="ref-links">[Label events](/features/labels#label-events) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L465)</div>
+<div className="ref-links">[Label events](/features/labels#label-events) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L465)</div>
 
 ### community.groups.update
 
@@ -967,7 +967,7 @@ sock.ev.on('community.groups.update', (event) => {})
   Server time in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L289)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L289)</div>
 
 ### messages.distribution-mismatch
 
@@ -981,7 +981,7 @@ sock.ev.on('messages.distribution-mismatch', (event) => {})
   The message whose recipients may have changed.
 </ResponseField>
 
-<div className="ref-links">[detectGroupDistributionMismatch](/concepts/message-delivery#detectgroupdistributionmismatch) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L231)</div>
+<div className="ref-links">[detectGroupDistributionMismatch](/concepts/message-delivery#detectgroupdistributionmismatch) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L231)</div>
 
 ### message-capping.update
 
@@ -1027,7 +1027,7 @@ It carries a [`NewChatMessageCapInfo`](/api-reference/connection#newchatmessagec
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Watch for changes](/features/account-limits#watch-for-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L527)</div>
+<div className="ref-links">[Watch for changes](/features/account-limits#watch-for-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L527)</div>
 
 ### groups.delete
 
@@ -1053,7 +1053,7 @@ sock.ev.on('groups.delete', (event) => {})
   Server time in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L278)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L278)</div>
 
 ### groups.dirty
 
@@ -1063,7 +1063,7 @@ These groups need fresh metadata. Pass their JIDs to groupMetadataBatch when rea
 sock.ev.on('groups.dirty', (items: string[]) => {})
 ```
 
-<div className="ref-links">[Query several groups at once](/features/groups#query-several-groups-at-once) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L346)</div>
+<div className="ref-links">[Query several groups at once](/features/groups#query-several-groups-at-once) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L346)</div>
 
 ### group.admin-report
 
@@ -1081,7 +1081,7 @@ sock.ev.on('group.admin-report', (event) => {})
   Report time in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L339)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L339)</div>
 
 ### group.invite-revoked
 
@@ -1107,7 +1107,7 @@ sock.ev.on('group.invite-revoked', (event) => {})
   Person whose invitation was revoked.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L328)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L328)</div>
 
 ### group.member-tag.update
 
@@ -1145,7 +1145,7 @@ sock.ev.on('group.member-tag.update', (event) => {})
   Whether the member turned on the "Admin" badge next to their name. Only counts while they are an admin.
 </ResponseField>
 
-<div className="ref-links">[Member tags](/features/groups#member-tags) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L423)</div>
+<div className="ref-links">[Member tags](/features/groups#member-tags) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L423)</div>
 
 ### group.membership-request
 
@@ -1171,7 +1171,7 @@ sock.ev.on('group.membership-request', (event) => {})
   Server time in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L379)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L379)</div>
 
 ### chats.clear
 
@@ -1194,7 +1194,7 @@ sock.ev.on('chats.clear', (event) => {})
   Which messages are gone: those up to its last timestamp.
 </ResponseField>
 
-<div className="ref-links">[Apply a cleared chat](/concepts/data-store#apply-a-cleared-chat) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L549)</div>
+<div className="ref-links">[Apply a cleared chat](/concepts/data-store#apply-a-cleared-chat) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L549)</div>
 
 ### chats.lock
 
@@ -1212,7 +1212,7 @@ sock.ev.on('chats.lock', (event) => {})
   Whether it is locked now.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L532)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L532)</div>
 
 ### chats.lock-settings
 
@@ -1230,7 +1230,7 @@ sock.ev.on('chats.lock-settings', (event) => {})
   Whether the folder is hidden from the chat list.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L539)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L539)</div>
 
 ### contacts.lid-change
 
@@ -1253,7 +1253,7 @@ It carries a [`ContactLidChange`](/api-reference/chats#contactlidchange).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[When someone changes their number](/features/contacts#when-someone-changes-their-number) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L210)</div>
+<div className="ref-links">[When someone changes their number](/features/contacts#when-someone-changes-their-number) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L210)</div>
 
 ### contacts.number-change
 
@@ -1288,7 +1288,7 @@ It carries a [`ContactNumberChange`](/api-reference/chats#contactnumberchange).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[When someone changes their number](/features/contacts#when-someone-changes-their-number) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L205)</div>
+<div className="ref-links">[When someone changes their number](/features/contacts#when-someone-changes-their-number) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L205)</div>
 
 ### contacts.sync-request
 
@@ -1302,7 +1302,7 @@ sock.ev.on('contacts.sync-request', (event) => {})
   When to do it, in Unix seconds. Missing if WhatsApp didn't say.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L212)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L212)</div>
 
 ### call-log.sync
 
@@ -1316,7 +1316,7 @@ sock.ev.on('call-log.sync', (event) => {})
   Synced details of the call.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L113)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L113)</div>
 
 ### newsletter-participants.update
 
@@ -1346,7 +1346,7 @@ sock.ev.on('newsletter-participants.update', (event) => {})
   Whose role changed.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L500)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L500)</div>
 
 ### newsletter-settings.update
 
@@ -1364,7 +1364,7 @@ sock.ev.on('newsletter-settings.update', (event) => {})
   The settings that changed, as WhatsApp sent them.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L513)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L513)</div>
 
 ### labels.reorder
 
@@ -1378,7 +1378,7 @@ sock.ev.on('labels.reorder', (event) => {})
   Label IDs from first to last.
 </ResponseField>
 
-<div className="ref-links">[Change the order](/features/labels#change-the-order) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L34)</div>
+<div className="ref-links">[Change the order](/features/labels#change-the-order) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L34)</div>
 
 ### labels.sublist
 
@@ -1404,7 +1404,7 @@ sock.ev.on('labels.sublist', (event) => {})
 
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L39)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L39)</div>
 
 ### community-participants.update
 
@@ -1434,7 +1434,7 @@ sock.ev.on('community-participants.update', (event) => {})
   Affected members.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L315)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L315)</div>
 
 ### community.owner.update
 
@@ -1460,7 +1460,7 @@ sock.ev.on('community.owner.update', (event) => {})
   When ownership changed, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Transfer ownership](/features/communities#transfer-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L348)</div>
+<div className="ref-links">[Transfer ownership](/features/communities#transfer-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L348)</div>
 
 ### agent.update
 
@@ -1498,7 +1498,7 @@ It carries a [`BusinessAgentUpdate`](/api-reference/business#businessagentupdate
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Follow changes](/features/chat-assignment#follow-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L26)</div>
+<div className="ref-links">[Follow changes](/features/chat-assignment#follow-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L26)</div>
 
 ### chat-assignment.update
 
@@ -1520,7 +1520,7 @@ It carries a [`ChatAssignmentUpdate`](/api-reference/business#chatassignmentupda
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Follow changes](/features/chat-assignment#follow-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L28)</div>
+<div className="ref-links">[Follow changes](/features/chat-assignment#follow-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L28)</div>
 
 ### chat-notes.update
 
@@ -1558,7 +1558,7 @@ sock.ev.on('chat-notes.update', (event) => {})
   Whether the note is plain text or structured.
 </ResponseField>
 
-<div className="ref-links">[Notes about a customer](/features/business#notes-about-a-customer) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L57)</div>
+<div className="ref-links">[Notes about a customer](/features/business#notes-about-a-customer) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L57)</div>
 
 ### quick-replies.update
 
@@ -1580,7 +1580,7 @@ sock.ev.on('quick-replies.update', (event) => {})
   Pass this as the timestamp when editing or removing the reply.
 </ResponseField>
 
-<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L79)</div>
+<div className="ref-links">[Quick replies](/features/business#quick-replies) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L79)</div>
 
 ### account.notice
 
@@ -1616,7 +1616,7 @@ Each item is an [`AccountNotice`](/api-reference/account#accountnotice).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[Read notices from WhatsApp](/features/privacy#read-notices-from-whatsapp) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L524)</div>
+<div className="ref-links">[Read notices from WhatsApp](/features/privacy#read-notices-from-whatsapp) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L524)</div>
 
 ### chat-theme.update
 
@@ -1650,7 +1650,7 @@ It carries a [`ChatThemeChange`](/api-reference/chats#chatthemechange).
   </ResponseField>
 </Expandable>
 
-<div className="ref-links">[When someone changes it](/messaging/chat-themes#when-someone-changes-it) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L445)</div>
+<div className="ref-links">[When someone changes it](/messaging/chat-themes#when-someone-changes-it) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L445)</div>
 
 ### event.notification
 
@@ -1662,7 +1662,7 @@ sock.ev.on('event.notification', (event: SharableEventNotification) => {})
 
 It carries a [`SharableEventNotification`](/api-reference/polls-and-events#sharableeventnotification).
 
-<div className="ref-links">[Events with a link](/messaging/polls-and-events#events-with-a-link) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L529)</div>
+<div className="ref-links">[Events with a link](/messaging/polls-and-events#events-with-a-link) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L529)</div>
 
 ### favorites.update
 
@@ -1676,7 +1676,7 @@ sock.ev.on('favorites.update', (event) => {})
   The JIDs of the chats.
 </ResponseField>
 
-<div className="ref-links">[Favorite chats](/messaging/chat-management#favorite-chats) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L560)</div>
+<div className="ref-links">[Favorite chats](/messaging/chat-management#favorite-chats) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L560)</div>
 
 ### settings.update
 
@@ -1714,7 +1714,7 @@ sock.ev.on('settings.update', (event) => {})
   ```
 </ResponseField>
 
-<div className="ref-links">[Read your lists](/features/broadcasts-stories#read-your-lists) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L574)</div>
+<div className="ref-links">[Read your lists](/features/broadcasts-stories#read-your-lists) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L574)</div>
 
 ### status-mute.update
 
@@ -1736,7 +1736,7 @@ sock.ev.on('status-mute.update', (event) => {})
   Whether the statuses are muted.
 </ResponseField>
 
-<div className="ref-links">[Mute someone's Status updates](/features/broadcasts-stories#mute-someones-status-updates) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L565)</div>
+<div className="ref-links">[Mute someone's Status updates](/features/broadcasts-stories#mute-someones-status-updates) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L565)</div>
 
 ### stickers.favorite
 
@@ -1758,7 +1758,7 @@ sock.ev.on('stickers.favorite', (event) => {})
   Synced sticker details.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L97)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L97)</div>
 
 ### stickers.remove-recent
 
@@ -1776,7 +1776,7 @@ sock.ev.on('stickers.remove-recent', (event) => {})
   The most recent send known to the removing device, if supplied.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L106)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L106)</div>
 
 ## Types
 
@@ -1789,7 +1789,7 @@ The event emitter on `sock.ev`: the usual `on`, `off` and `emit`, plus batching 
 type SocketEventEmitter = ReturnType<typeof makeEventBuffer>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L18)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L18)</div>
 
 ### BaileysEventEmitter
 
@@ -1842,7 +1842,7 @@ Sends events to listeners. `sock.ev` is one.
   Returns whether it was sent
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L687)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L687)</div>
 
 ### BaileysEvent
 
@@ -1852,4 +1852,4 @@ The name of an event of `sock.ev`.
 type BaileysEvent = keyof BaileysEventMap
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L684)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L684)</div>

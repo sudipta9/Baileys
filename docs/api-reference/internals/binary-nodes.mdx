@@ -48,7 +48,7 @@ function decompressingIfRequired(buffer: Buffer): Promise<Buffer<ArrayBufferLike
 
 **Returns** the bytes of the node
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L15)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L243)</div>
 
 ### decodeDecompressedBinaryNode()
 
@@ -84,7 +84,7 @@ function decodeDecompressedBinaryNode(
 
 **Throws** `Error` if the bytes end too early or are invalid
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L263)</div>
 
 ### decodeBinaryNode()
 
@@ -100,7 +100,7 @@ function decodeBinaryNode(buff: Buffer): Promise<BinaryNode>
 
 **Returns** the node
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L326)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/decode.ts#L275)</div>
 
 ### encodeBinaryNode()
 
@@ -128,7 +128,7 @@ function encodeBinaryNode(
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/encode.ts#L343)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/encode.ts#L363)</div>
 
 ### getBinaryNodeChildren()
 
@@ -151,7 +151,7 @@ function getBinaryNodeChildren(
 
 **Returns** the children. Empty if there are none
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L16)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L16)</div>
 
 ### getBinaryNodeChild()
 
@@ -174,7 +174,7 @@ function getBinaryNodeChild(
 
 **Returns** the child, or `undefined`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L45)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L45)</div>
 
 ### getAllBinaryNodeChildren()
 
@@ -190,7 +190,7 @@ function getAllBinaryNodeChildren(node: BinaryNode): BinaryNode[]
 
 **Returns** the children. Empty if its content isn't a list
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L55)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L55)</div>
 
 ### getBinaryNodeChildBuffer()
 
@@ -213,7 +213,7 @@ function getBinaryNodeChildBuffer(
 
 **Returns** the bytes, or `undefined`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L70)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L70)</div>
 
 ### getBinaryNodeChildString()
 
@@ -236,7 +236,7 @@ function getBinaryNodeChildString(
 
 **Returns** the text, or `undefined`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L84)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L84)</div>
 
 ### getBinaryNodeChildUInt()
 
@@ -264,7 +264,7 @@ function getBinaryNodeChildUInt(
 
 **Returns** the number, or `undefined`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L101)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L101)</div>
 
 ### assertNodeErrorFree()
 
@@ -280,7 +280,7 @@ function assertNodeErrorFree(node: BinaryNode): void
 
 **Throws** `Boom` with WhatsApp's text and its code in `data`. Group creation and addition limits are available in `output.payload.rateLimit` when supplied.
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L115)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L115)</div>
 
 ### reduceBinaryNodeToDictionary()
 
@@ -303,7 +303,7 @@ function reduceBinaryNodeToDictionary(
 
 **Returns** the values by name
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L142)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L142)</div>
 
 ### getBinaryNodeMessages()
 
@@ -319,7 +319,7 @@ function getBinaryNodeMessages(node: BinaryNode): proto.WebMessageInfo[]
 
 **Returns** the messages
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L165)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L165)</div>
 
 ### binaryNodeToString()
 
@@ -342,7 +342,7 @@ function binaryNodeToString(
 
 **Returns** the text
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L196)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/generic-utils.ts#L196)</div>
 
 ### buildAckStanza()
 
@@ -366,7 +366,7 @@ function buildAckStanza(node: BinaryNode, errorCode?: number, meId?: string): Bi
 
 **Returns** the stanza
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/stanza-ack.ts#L11)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/stanza-ack.ts#L11)</div>
 
 ## Types
 
@@ -387,7 +387,7 @@ object, so you can save it as it is.
   What is inside: more nodes, text or bytes.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L6)</div>
 
 ### BinaryNodeAttributes
 
@@ -397,7 +397,7 @@ The attributes of a node.
 type BinaryNodeAttributes = BinaryNode['attrs']
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L15)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L15)</div>
 
 ### BinaryNodeData
 
@@ -407,7 +407,7 @@ What is inside a node.
 type BinaryNodeData = BinaryNode['content']
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L17)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L17)</div>
 
 ### BinaryNodeCodingOptions
 
@@ -417,4 +417,4 @@ The tables of the binary format.
 type BinaryNodeCodingOptions = typeof constants
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L20)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/WABinary/types.ts#L20)</div>

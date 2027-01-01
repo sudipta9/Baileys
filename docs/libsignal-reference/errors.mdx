@@ -19,7 +19,7 @@ function isSignalError(error: unknown, code?: SignalErrorCode): error is SignalE
 if (isSignalError(error, 'DUPLICATE_MESSAGE')) return
 ```
 
-<div className="ref-links">[Handle errors](/libsignal/errors) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/errors.ts#L54)</div>
+<div className="ref-links">[Handle errors](/libsignal/errors) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/errors.ts#L54)</div>
 
 ## Classes
 
@@ -37,7 +37,7 @@ new SignalError(
 ): SignalError
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/errors.ts#L31)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/errors.ts#L31)</div>
 
 <ResponseField name="code" type="SignalErrorCode">
   What went wrong. Check this instead of the message.
@@ -56,7 +56,7 @@ new UntrustedIdentityError(
 ): UntrustedIdentityError
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/errors.ts#L41)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/errors.ts#L41)</div>
 
 <ResponseField name="address" type="string">
   The address string the identity was checked for.
@@ -89,4 +89,4 @@ type SignalErrorCode =
   | 'PROTOCOL_ERROR'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/errors.ts#L5)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/errors.ts#L5)</div>

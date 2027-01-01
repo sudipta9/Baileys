@@ -70,7 +70,7 @@ type SessionStore = BaseStore & {
   Returns the signed pre-key with this ID
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L64)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L64)</div>
 
 ### SenderKeyStore
 
@@ -96,7 +96,7 @@ type SenderKeyStore = BaseStore & {
   Returns the sender key stored under this ID
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L80)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L80)</div>
 
 ### SignalStore
 
@@ -106,7 +106,7 @@ A store for sessions and sender keys together.
 type SignalStore = SessionStore & SenderKeyStore
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L84)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L84)</div>
 
 ### SignalWrites
 
@@ -130,7 +130,7 @@ operation did not touch that kind of record.
   Keyed by sender-key id (see `senderKeyId`).
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L41)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L41)</div>
 
 ### StoredSession
 
@@ -141,7 +141,7 @@ A session row as stores hold it: either the libsignal-node 6.x JSON shape
 type StoredSession = LegacySessionRecord | Uint8Array
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L26)</div>
 
 ### LocalIdentity
 
@@ -151,7 +151,7 @@ Our side of every session: the identity key pair and registration id.
 type LocalIdentity = { identityKeyPair: KeyPair; registrationId: number }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L17)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L17)</div>
 
 ### KeyPair
 
@@ -161,7 +161,7 @@ An X25519 key pair. `public` may be 32 bytes or 33 with the 0x05 type byte.
 type KeyPair = { public: Uint8Array; private: Uint8Array }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L6)</div>
 
 ### SignedPreKeyPair
 
@@ -171,7 +171,7 @@ What your store returns for a signed pre-key.
 type SignedPreKeyPair = { keyPair: KeyPair; signature: Uint8Array }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L11)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L11)</div>
 
 ### RecordRef
 
@@ -181,7 +181,7 @@ A row an operation reads or writes, named so a store can lock it.
 type RecordRef = { type: RecordType; id: string }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L31)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L31)</div>
 
 ### RecordType
 
@@ -191,7 +191,7 @@ The kinds of rows that an operation locks.
 type RecordType = 'session' | 'identity' | 'sender-key'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L28)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L28)</div>
 
 ### MaybePromise
 
@@ -201,4 +201,4 @@ A value, or a promise of it.
 type MaybePromise<T> = T | Promise<T>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/store.ts#L3)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/store.ts#L3)</div>

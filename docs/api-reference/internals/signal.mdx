@@ -64,7 +64,7 @@ function createSignalIdentity(
 
 **Returns** the identity
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L46)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L48)</div>
 
 ### getPreKeys()
 
@@ -92,7 +92,7 @@ function getPreKeys(
 
 **Returns** the keys by ID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L61)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L63)</div>
 
 ### generateOrGetPreKeys()
 
@@ -119,7 +119,7 @@ function generateOrGetPreKeys(
 
 **Returns** the new keys, the last ID, and the first ID and number of keys to upload
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L77)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L148)</div>
 
 ### xmppSignedPreKey()
 
@@ -135,7 +135,7 @@ function xmppSignedPreKey(key: SignedKeyPair): BinaryNode
 
 **Returns** the node
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L101)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L191)</div>
 
 ### xmppPreKey()
 
@@ -155,7 +155,7 @@ function xmppPreKey(pair: KeyPair, id: number): BinaryNode
 
 **Returns** the node
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L118)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L208)</div>
 
 ### extractE2ESessionFromRetryReceipt()
 
@@ -182,7 +182,7 @@ function extractE2ESessionFromRetryReceipt(
 
 **Returns** the keys, or `null` if there are none or they are invalid
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L135)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L225)</div>
 
 ### parseAndInjectE2ESessions()
 
@@ -216,7 +216,7 @@ function parseAndInjectE2ESessions(
 
 **Throws** the first error of a device, after the other devices are done. If a session can't be saved, the rest is skipped and the error of the store is thrown
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L191)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L281)</div>
 
 ### extractDeviceJids()
 
@@ -249,7 +249,7 @@ function extractDeviceJids(
 
 **Returns** the devices
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L276)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L366)</div>
 
 ### getNextPreKeys()
 
@@ -273,7 +273,7 @@ function getNextPreKeys(
 
 **Returns** the keys by ID, and the change to save in the credentials
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L348)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L438)</div>
 
 ### getNextPreKeysNode()
 
@@ -304,7 +304,7 @@ function getNextPreKeysNode(
 
 **Returns** the stanza, and the two changes for the credentials
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L391)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/signal.ts#L512)</div>
 
 ### addTransactionCapability()
 
@@ -334,7 +334,7 @@ function addTransactionCapability(
 
 **Returns** the key store with `transaction()` and `transactWith()`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L540)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L571)</div>
 
 ### assertMeId()
 
@@ -352,7 +352,7 @@ function assertMeId(creds: AuthenticationCreds): string
 
 **Throws** `Boom` 401 if no phone is linked yet
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L951)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/auth-utils.ts#L1022)</div>
 
 ### readTcToken()
 
@@ -391,7 +391,7 @@ function readTcToken(
 
 **Returns** the token, or `undefined` if there is none or it expired
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/tc-token-utils.ts#L295)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/tc-token-utils.ts#L323)</div>
 
 ### issueTcTokenIfNeeded()
 
@@ -417,7 +417,7 @@ function issueTcTokenIfNeeded(
   Gets errors
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/tc-token-utils.ts#L322)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/tc-token-utils.ts#L397)</div>
 
 ### handleIdentityChange()
 
@@ -448,7 +448,7 @@ function handleIdentityChange(
 
 **Returns** what was done
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L90)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L97)</div>
 
 ### verifyNoiseCertificateChain()
 
@@ -482,7 +482,7 @@ function verifyNoiseCertificateChain(
 
 **Throws** `Boom` 400 if a check fails
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L81)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L81)</div>
 
 ### makeNoiseHandler()
 
@@ -539,7 +539,7 @@ function makeNoiseHandler(options: {
 
 **Returns** functions for the handshake, and to encrypt and decrypt frames
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L149)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/noise-handler.ts#L149)</div>
 
 ### generateLoginNode()
 
@@ -559,7 +559,7 @@ function generateLoginNode(userJid: string, config: SocketConfig): proto.IClient
 
 **Returns** the login data
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L82)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L82)</div>
 
 ### generateRegistrationNode()
 
@@ -582,7 +582,7 @@ function generateRegistrationNode(
 
 **Returns** the registration data
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L115)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L115)</div>
 
 ### configureSuccessfulPairing()
 
@@ -617,7 +617,7 @@ function configureSuccessfulPairing(
 
 **Throws** `Boom` if a signature is wrong or something is missing
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L182)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L182)</div>
 
 ### encodeSignedDeviceIdentity()
 
@@ -640,7 +640,7 @@ function encodeSignedDeviceIdentity(
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L286)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/validate-connection.ts#L286)</div>
 
 ### getCompanionWebClientType()
 
@@ -658,7 +658,7 @@ function getCompanionWebClientType(
 
 **Returns** the number
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L42)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L42)</div>
 
 ### getCompanionPlatformId()
 
@@ -674,7 +674,7 @@ function getCompanionPlatformId(browser: WABrowserDescription): string
 
 **Returns** the number as text
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L56)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L56)</div>
 
 ### getPairingCodePlatform()
 
@@ -695,7 +695,7 @@ function getPairingCodePlatform(browser: WABrowserDescription): {
 
 **Returns** the number, and the name the phone shows while linking
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L71)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L71)</div>
 
 ### buildPairingQRData()
 
@@ -733,7 +733,7 @@ function buildPairingQRData(
 
 **Returns** the text to show as a QR code
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L96)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L96)</div>
 
 ### getPlatformId()
 
@@ -749,7 +749,7 @@ function getPlatformId(browser: string): string
 
 **Returns** the number as text. An unknown name gives Chrome's
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/browser-utils.ts#L36)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/browser-utils.ts#L36)</div>
 
 ## Types
 
@@ -858,7 +858,7 @@ Encrypts and decrypts messages with the Signal protocol.
   Omitted scope clears both stores; an explicit scope clears only that store. Implementations must honor it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L63)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L63)</div>
 
 ### SignalRepositoryWithLIDStore
 
@@ -874,7 +874,28 @@ Has everything in [`SignalRepository`](/api-reference/internals/signal#signalrep
   Stops the caches it uses.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L113)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Signal.ts#L113)</div>
+
+### PendingHistoryMessage
+
+A notification of a history chunk, with what is needed to process the chunk again.
+
+```ts
+type PendingHistoryMessage = MinimalMessage & {
+  notification: Uint8Array
+  starts: number
+}
+```
+
+<ResponseField name="notification" type="Uint8Array" required>
+  The encoded `HistorySyncNotification`.
+</ResponseField>
+
+<ResponseField name="starts" type="number" required>
+  How many times the chunk was started.
+</ResponseField>
+
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L90)</div>
 
 ### LidLayout
 
@@ -901,7 +922,7 @@ all accounts of a database share the LIDs.
   If the account is closed then, the store deletes those keys, and the next message to each group makes a new one.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L300)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Auth.ts#L319)</div>
 
 ### IdentityChangeResult
 
@@ -928,7 +949,7 @@ type IdentityChangeResult =
   The error.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L8)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L15)</div>
 
 ### IdentityChangeContext
 
@@ -980,7 +1001,7 @@ What [`handleIdentityChange`](/api-reference/internals/signal#handleidentitychan
   ```
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L28)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/identity-change-handler.ts#L35)</div>
 
 ### CompanionWebClientType
 
@@ -999,7 +1020,7 @@ WhatsApp's number for each app that can be linked, used in QR codes and pairing 
 | `UWP` | `8` | The desktop app on Windows. |
 | `OTHER_WEB_CLIENT` | `9` | Any other app. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L4)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/companion-reg-client-utils.ts#L4)</div>
 
 ### NodeSqliteDatabase
 
@@ -1023,7 +1044,7 @@ has no `node:sqlite` types; a real `DatabaseSync` fits this shape.
   Closes the database.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L29)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L32)</div>
 
 ### BunSqliteDatabase
 
@@ -1053,7 +1074,7 @@ shape. Bun reports an open transaction as `inTransaction` where
   connection alive.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L54)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L58)</div>
 
 ### WAInitResponse
 
@@ -1071,7 +1092,7 @@ The answer to WhatsApp's old pairing request. Baileys doesn't use it.
   The status code.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L104)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/index.ts#L104)</div>
 
 ## Constants
 
@@ -1123,4 +1144,4 @@ const sqliteDriverLoaders = {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L222)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/use-sqlite-auth-state.ts#L282)</div>

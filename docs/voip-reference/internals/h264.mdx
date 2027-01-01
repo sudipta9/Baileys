@@ -32,7 +32,7 @@ The type of a NAL unit, one of `NalUnitType` or another number from the H.264 st
 function nalType(nal: Uint8Array): number
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L35)</div>
 
 ### splitNalUnits()
 
@@ -42,7 +42,7 @@ Splits a complete Annex-B buffer into NAL units (start codes removed). Bytes bef
 function splitNalUnits(data: Uint8Array): Buffer<ArrayBufferLike>[]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L59)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L59)</div>
 
 ### joinNalUnits()
 
@@ -52,7 +52,7 @@ Joins NAL units into Annex-B with 4-byte start codes.
 function joinNalUnits(nals: readonly Uint8Array[]): Buffer
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L75)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L75)</div>
 
 ### splitAccessUnits()
 
@@ -65,7 +65,7 @@ function splitAccessUnits(
 ): AccessUnit[]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L214)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L214)</div>
 
 ### spsCodec()
 
@@ -80,7 +80,7 @@ function spsCodec(sps: Uint8Array): {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L220)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L220)</div>
 
 ## Classes
 
@@ -97,7 +97,7 @@ arbitrary slice order are not supported, which Constrained Baseline encoders do 
 new AnnexBSplitter(options?: AnnexBSplitterOptions): AnnexBSplitter
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L97)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L97)</div>
 
 #### AnnexBSplitter.push
 
@@ -107,7 +107,7 @@ Feeds bytes and returns the access units completed by them.
 .push(chunk: Uint8Array): AccessUnit[]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L113)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L113)</div>
 
 #### AnnexBSplitter.flush
 
@@ -117,7 +117,7 @@ Ends the stream: returns the last NAL's access unit, if any, and resets the spli
 .flush(): AccessUnit[]
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L144)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L144)</div>
 
 ## Types
 
@@ -140,7 +140,7 @@ H.264 `nal_unit_type` values this package looks at (ITU-T H.264 table 7-1).
 | `EndOfStream` | `11` |
 | `Filler` | `12` |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L7)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L7)</div>
 
 ### AccessUnit
 
@@ -158,7 +158,7 @@ One coded picture.
   True when it holds an IDR slice.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L23)</div>
 
 ### AnnexBSplitterOptions
 
@@ -169,4 +169,4 @@ Options of `AnnexBSplitter`.
   keyframe can be decoded on its own. Defaults to true.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/voip/src/annexb.ts#L81)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/voip/src/annexb.ts#L81)</div>

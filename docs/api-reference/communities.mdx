@@ -69,7 +69,7 @@ sock.communityCreate(subject: string, body: string): Promise<GroupMetadata | nul
 const community = await sock.communityCreate('Neighbourhood', 'Everything about our street')
 ```
 
-<div className="ref-links">[Create a community](/features/communities#create-a-community) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L252)</div>
+<div className="ref-links">[Create a community](/features/communities#create-a-community) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L252)</div>
 
 ### communityMetadata
 
@@ -90,7 +90,7 @@ const metadata = await sock.communityMetadata(communityJid)
 console.log(metadata.subject, metadata.isCommunity, metadata.participants.length)
 ```
 
-<div className="ref-links">[Query community metadata](/features/communities#query-community-metadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L236)</div>
+<div className="ref-links">[Query community metadata](/features/communities#query-community-metadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L236)</div>
 
 ### communityFetchAllParticipating
 
@@ -106,7 +106,7 @@ sock.communityFetchAllParticipating(): Promise<{ [jid: string]: GroupMetadata }>
 const communities = await sock.communityFetchAllParticipating()
 ```
 
-<div className="ref-links">[Query community metadata](/features/communities#query-community-metadata) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L243)</div>
+<div className="ref-links">[Query community metadata](/features/communities#query-community-metadata) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L243)</div>
 
 ### communityCreateGroup
 
@@ -138,7 +138,7 @@ sock.communityCreateGroup(
 const group = await sock.communityCreateGroup('Parking', ['1234@s.whatsapp.net'], community.id)
 ```
 
-<div className="ref-links">[Create a group inside a community](/features/communities#create-a-group-inside-a-community) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L262)</div>
+<div className="ref-links">[Create a group inside a community](/features/communities#create-a-group-inside-a-community) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L262)</div>
 
 ### communityLinkGroup
 
@@ -161,7 +161,7 @@ await sock.communityLinkGroup(groupJid, communityJid)
 await sock.communityUnlinkGroup(groupJid, communityJid)
 ```
 
-<div className="ref-links">[Link and unlink existing groups](/features/communities#link-and-unlink-existing-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L297)</div>
+<div className="ref-links">[Link and unlink existing groups](/features/communities#link-and-unlink-existing-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L297)</div>
 
 ### communityUnlinkGroup
 
@@ -187,7 +187,7 @@ await sock.communityLinkGroup(groupJid, communityJid)
 await sock.communityUnlinkGroup(groupJid, communityJid)
 ```
 
-<div className="ref-links">[Link and unlink existing groups](/features/communities#link-and-unlink-existing-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L305)</div>
+<div className="ref-links">[Link and unlink existing groups](/features/communities#link-and-unlink-existing-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L305)</div>
 
 ### communitySubgroups
 
@@ -211,7 +211,7 @@ sock.communitySubgroups(parent: string, hint?: string): Promise<CommunitySubgrou
 const groups = await sock.communitySubgroups(communityJid)
 ```
 
-<div className="ref-links">[See every group in a community](/features/communities#see-every-group-in-a-community) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L219)</div>
+<div className="ref-links">[See every group in a community](/features/communities#see-every-group-in-a-community) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L219)</div>
 
 ### communityLeave
 
@@ -229,7 +229,7 @@ sock.communityLeave(id: string): Promise<void>
 await sock.communityLeave(communityJid)
 ```
 
-<div className="ref-links">[Leave a community](/features/communities#leave-a-community) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L273)</div>
+<div className="ref-links">[Leave a community](/features/communities#leave-a-community) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L273)</div>
 
 ### communityAllowMemberGroupCreation
 
@@ -254,7 +254,7 @@ sock.communityAllowMemberGroupCreation(
 await sock.communityAllowMemberGroupCreation(communityJid, false)
 ```
 
-<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L146)</div>
+<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L146)</div>
 
 ### communitySuggestions
 
@@ -281,7 +281,7 @@ sock.communitySuggestions(
 const pending = await sock.communitySuggestions(communityJid, groupJid)
 ```
 
-<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L155)</div>
+<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L155)</div>
 
 ### communitySuggestGroup
 
@@ -311,7 +311,7 @@ const suggestion = await sock.communitySuggestGroup(communityJid, {
 })
 ```
 
-<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L164)</div>
+<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L164)</div>
 
 ### communityReviewSuggestions
 
@@ -343,7 +343,7 @@ sock.communityReviewSuggestions(
 const results = await sock.communityReviewSuggestions(communityJid, pending, 'approve')
 ```
 
-<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L174)</div>
+<div className="ref-links">[Suggest groups](/features/communities#suggest-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L174)</div>
 
 ### communityTransferOwnership
 
@@ -369,7 +369,7 @@ sock.ev.on('community.owner.update', ({ id, oldOwner, newOwner, timestamp }) => 
 })
 ```
 
-<div className="ref-links">[Transfer ownership](/features/communities#transfer-ownership) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L186)</div>
+<div className="ref-links">[Transfer ownership](/features/communities#transfer-ownership) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L186)</div>
 
 ### communityGroupInfo
 
@@ -405,7 +405,7 @@ const { outcome } = await sock.communityJoinGroup(communityJid, groupJid)
 if (outcome === 'pending') console.log('an admin has to approve you first')
 ```
 
-<div className="ref-links">[Preview and join a group](/features/communities#preview-and-join-a-group) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L196)</div>
+<div className="ref-links">[Preview and join a group](/features/communities#preview-and-join-a-group) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L196)</div>
 
 ### communityJoinGroup
 
@@ -441,7 +441,7 @@ const { outcome } = await sock.communityJoinGroup(communityJid, groupJid)
 if (outcome === 'pending') console.log('an admin has to approve you first')
 ```
 
-<div className="ref-links">[Preview and join a group](/features/communities#preview-and-join-a-group) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L206)</div>
+<div className="ref-links">[Preview and join a group](/features/communities#preview-and-join-a-group) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L206)</div>
 
 ### communitySubgroupCounts
 
@@ -468,7 +468,7 @@ sock.communitySubgroupCounts(
 const counts = await sock.communitySubgroupCounts(communityJid)
 ```
 
-<div className="ref-links">[See every group in a community](/features/communities#see-every-group-in-a-community) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L228)</div>
+<div className="ref-links">[See every group in a community](/features/communities#see-every-group-in-a-community) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L228)</div>
 
 ### communityUpdateSubject
 
@@ -493,7 +493,7 @@ await sock.communityUpdateDescription(communityJid, 'New description')
 await sock.communityUpdateDescription(communityJid)
 ```
 
-<div className="ref-links">[Subject and description](/features/communities#subject-and-description) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L281)</div>
+<div className="ref-links">[Subject and description](/features/communities#subject-and-description) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L281)</div>
 
 ### communityUpdateDescription
 
@@ -518,7 +518,7 @@ await sock.communityUpdateDescription(communityJid, 'New description')
 await sock.communityUpdateDescription(communityJid)
 ```
 
-<div className="ref-links">[Subject and description](/features/communities#subject-and-description) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L289)</div>
+<div className="ref-links">[Subject and description](/features/communities#subject-and-description) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L289)</div>
 
 ### communityFetchLinkedGroups
 
@@ -541,7 +541,7 @@ for (const group of linkedGroups) {
 }
 ```
 
-<div className="ref-links">[List linked groups](/features/communities#list-linked-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L313)</div>
+<div className="ref-links">[List linked groups](/features/communities#list-linked-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L313)</div>
 
 ### communityParticipantsUpdate
 
@@ -574,7 +574,7 @@ sock.communityParticipantsUpdate(
 const results = await sock.communityParticipantsUpdate(communityJid, ['1234@s.whatsapp.net'], 'remove')
 ```
 
-<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L324)</div>
+<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L324)</div>
 
 ### communityRequestParticipantsList
 
@@ -595,7 +595,7 @@ const requests = await sock.communityRequestParticipantsList(communityJid)
 await sock.communityRequestParticipantsUpdate(communityJid, ['1234@s.whatsapp.net'], 'approve') // or 'reject'
 ```
 
-<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L336)</div>
+<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L336)</div>
 
 ### communityRequestParticipantsUpdate
 
@@ -628,7 +628,7 @@ const requests = await sock.communityRequestParticipantsList(communityJid)
 await sock.communityRequestParticipantsUpdate(communityJid, ['1234@s.whatsapp.net'], 'approve') // or 'reject'
 ```
 
-<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L346)</div>
+<div className="ref-links">[Manage members](/features/communities#manage-members) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L346)</div>
 
 ### communityInviteCode
 
@@ -648,7 +648,7 @@ sock.communityInviteCode(jid: string): Promise<string | undefined>
 const code = await sock.communityInviteCode(communityJid)
 ```
 
-<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L358)</div>
+<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L358)</div>
 
 ### communityRevokeInvite
 
@@ -668,7 +668,7 @@ sock.communityRevokeInvite(jid: string): Promise<string | undefined>
 const newCode = await sock.communityRevokeInvite(communityJid)
 ```
 
-<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L366)</div>
+<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L366)</div>
 
 ### communityAcceptInvite
 
@@ -688,7 +688,7 @@ sock.communityAcceptInvite(code: string): Promise<string | undefined>
 const joinedJid = await sock.communityAcceptInvite(code)
 ```
 
-<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L374)</div>
+<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L374)</div>
 
 ### communityGetInviteInfo
 
@@ -708,7 +708,7 @@ sock.communityGetInviteInfo(code: string): Promise<GroupMetadata>
 const info = await sock.communityGetInviteInfo(code)
 ```
 
-<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L382)</div>
+<div className="ref-links">[Invites](/features/communities#invites) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L382)</div>
 
 ### communityAcceptInviteV4
 
@@ -731,7 +731,7 @@ sock.communityAcceptInviteV4(
 
 **Returns** the community's JID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L391)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L391)</div>
 
 ### communityRevokeInviteV4
 
@@ -754,7 +754,7 @@ sock.communityRevokeInviteV4(
 
 **Returns** whether WhatsApp accepted the request
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L403)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L403)</div>
 
 ### communityToggleEphemeral
 
@@ -779,7 +779,7 @@ sock.communityToggleEphemeral(
 await sock.communityToggleEphemeral(communityJid, 7 * 24 * 60 * 60)
 ```
 
-<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L411)</div>
+<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L411)</div>
 
 ### communitySettingUpdate
 
@@ -801,7 +801,7 @@ sock.communitySettingUpdate(jid: string, setting: GroupSetting): Promise<void>
 await sock.communitySettingUpdate(communityJid, 'announcement')
 ```
 
-<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L419)</div>
+<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L419)</div>
 
 ### communityMemberAddMode
 
@@ -826,7 +826,7 @@ sock.communityMemberAddMode(
 await sock.communityMemberAddMode(communityJid, 'admin_add')
 ```
 
-<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L427)</div>
+<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L427)</div>
 
 ### communityJoinApprovalMode
 
@@ -848,7 +848,7 @@ sock.communityJoinApprovalMode(jid: string, mode: 'on' | 'off'): Promise<void>
 await sock.communityJoinApprovalMode(communityJid, 'on')
 ```
 
-<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L435)</div>
+<div className="ref-links">[Settings](/features/communities#settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L435)</div>
 
 ## Types
 
@@ -892,7 +892,7 @@ A group visible in the community directory.
   Whether a request to join is pending.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L7)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L7)</div>
 
 ### CommunitySubgroupCount
 
@@ -906,7 +906,7 @@ The current size of one subgroup.
   How many people are in it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L29)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L29)</div>
 
 ### CommunityGroupInfo
 
@@ -932,7 +932,7 @@ type CommunityGroupInfo = GroupMetadata & {
   Whether a request to join is pending.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L37)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L37)</div>
 
 ### CommunityJoinResult
 
@@ -946,7 +946,7 @@ The server's response to a subgroup join.
   A pending request does not grant membership.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L47)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L47)</div>
 
 ### CommunityGroupProposal
 
@@ -980,7 +980,7 @@ A proposal for a new group in a community.
   Who can share recent history. Defaults to admins.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L55)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L55)</div>
 
 ### CommunitySubgroupSuggestion
 
@@ -1022,7 +1022,7 @@ A pending suggestion and the member who proposed it.
   Whether the group is hidden, if supplied.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L73)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L73)</div>
 
 ### CommunitySuggestionTarget
 
@@ -1036,7 +1036,7 @@ Identifies a proposal for review. Pass the suggestion itself or just these field
   The proposer's JID. Required to approve or reject.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L95)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L95)</div>
 
 ### CommunitySuggestionResult
 
@@ -1050,7 +1050,7 @@ type CommunitySuggestionResult = CommunitySuggestionTarget & { status: string }
   `200` on success, WhatsApp's error code, or `unknown` when its reply left this suggestion out.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L103)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L103)</div>
 
 ### LinkedGroup
 
@@ -1076,7 +1076,7 @@ A group in a community.
   How many members it has.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L109)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L109)</div>
 
 ### CommunityLinkedGroups
 
@@ -1094,4 +1094,4 @@ A community and the groups in it.
   The groups in the community.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L123)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/communities.ts#L123)</div>

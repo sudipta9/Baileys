@@ -23,12 +23,12 @@ function makeWASocket(config: UserFacingSocketConfig): WASocket
 **Returns** the socket
 
 ```ts Example
-const { state, saveCreds } = await useMultiFileAuthState('auth')
+const { state, saveCreds } = await useSqliteAuthState({ dbPath: './session.db' })
 const sock = makeWASocket({ auth: state })
 sock.ev.on('creds.update', saveCreds)
 ```
 
-<div className="ref-links">[Quickstart](/quickstart) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [See what WhatsApp sends](/advanced/custom-functionality#see-what-whatsapp-sends) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Socket/index.ts#L20)</div>
+<div className="ref-links">[Quickstart](/quickstart) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [See what WhatsApp sends](/advanced/custom-functionality#see-what-whatsapp-sends) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Socket/index.ts#L20)</div>
 
 ## Types
 
@@ -40,7 +40,7 @@ What you pass to `makeWASocket()`: `auth`, plus any option of [`SocketConfig`](/
 type UserFacingSocketConfig = Partial<SocketConfig> & { auth: AuthenticationState }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/index.ts#L35)</div>
 
 ### WASocket
 
@@ -71,7 +71,7 @@ type WASocket = WASocketConnection &
   WASocketAdvanced
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/index.ts#L38)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/index.ts#L38)</div>
 
 ## Constants
 
@@ -120,4 +120,4 @@ const DEFAULT_CONNECTION_CONFIG = {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L89)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Defaults/index.ts#L90)</div>

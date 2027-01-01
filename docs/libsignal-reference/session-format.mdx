@@ -33,7 +33,7 @@ A core legacy projection as the JSON row 6.x reads, keeping the backlog limit.
 function toStoredSession(options: LegacySnapshotSession): LegacySessionRecord
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/session-format.ts#L24)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/session-format.ts#L24)</div>
 
 ### hasOpenSession()
 
@@ -43,7 +43,7 @@ Does a stored row, in either format, hold a session that can send?
 function hasOpenSession(stored: StoredSession | undefined | null): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/session-format.ts#L31)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/session-format.ts#L31)</div>
 
 ### isLegacySessionRecord()
 
@@ -53,7 +53,7 @@ Whether a stored row has the JSON format of 6.x.
 function isLegacySessionRecord(value: unknown): value is LegacySessionRecord
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L27)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L27)</div>
 
 ### legacySkippedKeyLimit()
 
@@ -63,7 +63,7 @@ The number of skipped message keys the row says to keep, if it is valid.
 function legacySkippedKeyLimit(record: LegacySessionRecord): number | undefined
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L30)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L30)</div>
 
 ### entryRegistrationId()
 
@@ -76,7 +76,7 @@ function entryRegistrationId(
 ): number | undefined
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L36)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L36)</div>
 
 ### pickOpenLegacySession()
 
@@ -89,7 +89,7 @@ function pickOpenLegacySession(
 ): LegacySessionEntry | undefined
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L51)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L51)</div>
 
 ### hasOpenLegacySession()
 
@@ -99,7 +99,7 @@ Whether a row in the 6.x format holds a session that can send.
 function hasOpenLegacySession(record: LegacySessionRecord): boolean
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L61)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L61)</div>
 
 ### toTypedRecord()
 
@@ -109,7 +109,7 @@ Legacy on-disk JSON → the bridge's typed model.
 function toTypedRecord(record: LegacySessionRecord): LegacySessionRecordV1
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session-codec.ts#L109)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session-codec.ts#L116)</div>
 
 ### fromTypedRecord()
 
@@ -119,7 +119,7 @@ The bridge's typed model → legacy on-disk JSON, byte-for-byte comparable.
 function fromTypedRecord(record: LegacySessionRecordV1): LegacySessionRecord
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session-codec.ts#L124)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session-codec.ts#L131)</div>
 
 ## Types
 
@@ -135,7 +135,7 @@ type LegacySessionEntry = {
 }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L2)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L2)</div>
 
 ### LegacySessionRecord
 
@@ -159,4 +159,4 @@ A session row in the JSON format of 6.x.
   live sessions that look unusable until the same thing is done here.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L11)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/legacy-session.ts#L11)</div>

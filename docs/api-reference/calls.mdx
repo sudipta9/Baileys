@@ -46,7 +46,7 @@ const token = await sock.createCallLink('video')
 const link = `${CALL_VIDEO_PREFIX}${token}`
 ```
 
-<div className="ref-links">[Create a call link](/calls/call-events#create-a-call-link) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L24)</div>
+<div className="ref-links">[Create a call link](/calls/call-events#create-a-call-link) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L24)</div>
 
 ### rejectCall
 
@@ -72,7 +72,7 @@ sock.ev.on('call', async calls => {
 })
 ```
 
-<div className="ref-links">[Reject incoming calls](/calls/call-events#reject-incoming-calls) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L45)</div>
+<div className="ref-links">[Reject incoming calls](/calls/call-events#reject-incoming-calls) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L45)</div>
 
 ### setCallStanzaHandler
 
@@ -91,7 +91,7 @@ sock.setCallStanzaHandler(handler: CallStanzaHandler | undefined): void
 sock.setCallStanzaHandler(handler)
 ```
 
-<div className="ref-links">[The call stanza hook](/calls/under-the-hood#the-call-stanza-hook) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L53)</div>
+<div className="ref-links">[The call stanza hook](/calls/under-the-hood#the-call-stanza-hook) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/calls.ts#L53)</div>
 
 ## Types
 
@@ -113,7 +113,7 @@ type WACallUpdateType =
   | 'terminate'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L7)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L7)</div>
 
 ### WACallEvent
 
@@ -163,7 +163,7 @@ A change to a call, from the `call` event.
   The delay to WhatsApp's call server, in milliseconds. Only with `'relaylatency'`.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L19)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L19)</div>
 
 ### CallStanzaAck
 
@@ -176,7 +176,7 @@ What a [`CallStanzaHandler`](/api-reference/calls#callstanzahandler) decided abo
 type CallStanzaAck = 'baileys' | 'handled'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L50)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L50)</div>
 
 ### CallStanzaDecision
 
@@ -186,7 +186,7 @@ What a [`CallStanzaHandler`](/api-reference/calls#callstanzahandler) returns.
   Who acknowledges the stanza.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L53)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L53)</div>
 
 ### CallStanzaHandler
 
@@ -214,7 +214,7 @@ type CallStanzaHandler = (
   | undefined
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L73)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Call.ts#L73)</div>
 
 ## Constants
 

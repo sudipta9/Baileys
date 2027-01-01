@@ -130,7 +130,7 @@ Events that are waiting to be sent together.
   Changes to groups, by JID.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L620)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L620)</div>
 
 ### CoreEventMap
 
@@ -154,7 +154,7 @@ type CoreEventMap = Omit<
 >
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L722)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L722)</div>
 
 ### CoreEventSink
 
@@ -164,7 +164,7 @@ The part of an emitter that helpers which only send events need.
 type CoreEventSink = Pick<BaileysEventEmitter<CoreEventMap>, 'emit'>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L738)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/Events.ts#L738)</div>
 
 ### DebouncedTimeout
 
@@ -174,7 +174,7 @@ A timer made by [`debouncedTimeout`](/api-reference/internals/other#debouncedtim
 type DebouncedTimeout = ReturnType<typeof debouncedTimeout>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L204)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L204)</div>
 
 ## Functions
 
@@ -226,7 +226,7 @@ function makeEventBuffer(logger: ILogger): BaileysBufferableEventEmitter
 
 **Returns** the event emitter
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/event-buffer.ts#L187)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/event-buffer.ts#L190)</div>
 
 ### isStringNullOrEmpty()
 
@@ -244,7 +244,7 @@ function isStringNullOrEmpty(
 
 **Returns** whether it is `null`, `undefined` or `''`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L81)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L81)</div>
 
 ### writeRandomPadMax16()
 
@@ -260,7 +260,7 @@ function writeRandomPadMax16(msg: Uint8Array): Buffer<ArrayBuffer>
 
 **Returns** the message with padding
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L91)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L91)</div>
 
 ### unpadRandomMax16()
 
@@ -278,7 +278,7 @@ function unpadRandomMax16(e: Uint8Array | Buffer<ArrayBufferLike>): Uint8Array
 
 **Throws** `Error` if the message is empty or the padding is longer than the message
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L105)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L105)</div>
 
 ### generateParticipantHashV2()
 
@@ -294,7 +294,7 @@ function generateParticipantHashV2(participants: string[]): string
 
 **Returns** the hash, starting with `2:`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L126)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L126)</div>
 
 ### encodeWAMessage()
 
@@ -310,7 +310,7 @@ function encodeWAMessage(message: proto.IMessage): Buffer<ArrayBuffer>
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L138)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L138)</div>
 
 ### generateRegistrationId()
 
@@ -322,7 +322,7 @@ function generateRegistrationId(): number
 
 **Returns** the ID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L145)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L145)</div>
 
 ### encodeBigEndian()
 
@@ -342,7 +342,7 @@ function encodeBigEndian(e: number, t?: number): Uint8Array
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L157)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L157)</div>
 
 ### debouncedTimeout()
 
@@ -370,7 +370,7 @@ function debouncedTimeout(
 
 **Returns** the timer
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L213)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L213)</div>
 
 ### delayCancellable()
 
@@ -386,7 +386,7 @@ function delayCancellable(ms: number): { cancel: () => void; delay: Promise<void
 
 **Returns** the promise in `delay`, and `cancel()`, which rejects it
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L248)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L248)</div>
 
 ### promiseTimeout()
 
@@ -411,7 +411,7 @@ function promiseTimeout<T>(
 
 **Throws** `Boom` 408 when it takes too long
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L288)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L288)</div>
 
 ### generateMessageID()
 
@@ -423,7 +423,7 @@ function generateMessageID(): string
 
 **Returns** the ID, starting with `3EB0`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L375)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L375)</div>
 
 ### bindWaitForEvent()
 
@@ -621,7 +621,7 @@ function bindWaitForEvent<
 **Returns** the function. Give it the check and, if you like, a time limit in milliseconds. It rejects when the
 connection closes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L387)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L387)</div>
 
 ### bindWaitForConnectionUpdate()
 
@@ -639,7 +639,7 @@ function bindWaitForConnectionUpdate(
 
 **Returns** the function. Give it the check and, if you like, a time limit in milliseconds
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L440)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L440)</div>
 
 ### generateMdTagPrefix()
 
@@ -651,7 +651,7 @@ function generateMdTagPrefix(): string
 
 **Returns** the prefix
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L531)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L531)</div>
 
 ### getStatusFromReceiptType()
 
@@ -669,7 +669,7 @@ function getStatusFromReceiptType(
 
 **Returns** the status, or `undefined` for a type that doesn't change it
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L550)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L550)</div>
 
 ### getErrorCodeFromStreamError()
 
@@ -696,7 +696,7 @@ function getErrorCodeFromStreamError(node: BinaryNode): {
 
 **Returns** the `reason` and the `statusCode`
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L576)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L576)</div>
 
 ### getCallStatusFromNode()
 
@@ -712,7 +712,7 @@ function getCallStatusFromNode(node: BinaryNode): WACallUpdateType
 
 **Returns** what happened
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L611)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L611)</div>
 
 ### getCodeFromWSError()
 
@@ -728,7 +728,7 @@ function getCodeFromWSError(error: Error): number
 
 **Returns** the HTTP code in the error, 408 for network problems, or 500 for anything else
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L658)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L658)</div>
 
 ### isWABusinessPlatform()
 
@@ -744,7 +744,7 @@ function isWABusinessPlatform(platform: string): platform is 'smba' | 'smbi'
 
 **Returns** whether it is WhatsApp Business on iPhone or Android
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L683)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L683)</div>
 
 ### trimUndefined()
 
@@ -760,7 +760,7 @@ function trimUndefined(obj: { [_: string]: any }): { [_: string]: any }
 
 **Returns** the same object
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L694)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L694)</div>
 
 ### bytesToCrockford()
 
@@ -776,7 +776,7 @@ function bytesToCrockford(buffer: Buffer): string
 
 **Returns** the text
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L712)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L712)</div>
 
 ### encodeNewsletterMessage()
 
@@ -792,7 +792,7 @@ function encodeNewsletterMessage(message: proto.IMessage): Uint8Array
 
 **Returns** the bytes
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L740)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L740)</div>
 
 ### runDetached()
 
@@ -837,7 +837,7 @@ function runDetached(
                  with the call site
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L757)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/generics.ts#L757)</div>
 
 ### isUsernameKey()
 
@@ -853,7 +853,7 @@ function isUsernameKey(key: string): boolean
 
 **Returns** whether it does
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L80)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L80)</div>
 
 ### getMessageKeyUsernames()
 
@@ -869,7 +869,7 @@ function getMessageKeyUsernames(key: WAMessageKey): UsernameUpdate[]
 
 **Returns** each username with its LID, or with its phone number JID if the key has no LID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L99)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L99)</div>
 
 ### getGroupMetadataUsernames()
 
@@ -886,4 +886,4 @@ function getGroupMetadataUsernames(metadata: GroupMetadata): UsernameUpdate[]
 
 **Returns** each username with its JID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L111)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/username.ts#L111)</div>

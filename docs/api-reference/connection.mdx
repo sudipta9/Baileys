@@ -63,7 +63,7 @@ sock.ev.on('connection.update', async ({ qr }) => {
 })
 ```
 
-<div className="ref-links">[Pairing code](/authentication/pairing-code) [Request a code](/authentication/pairing-code#request-a-code) [Choose the code yourself](/authentication/pairing-code#choose-the-code-yourself) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L141)</div>
+<div className="ref-links">[Pairing code](/authentication/pairing-code) [Request a code](/authentication/pairing-code#request-a-code) [Choose the code yourself](/authentication/pairing-code#choose-the-code-yourself) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L141)</div>
 
 ### logout
 
@@ -78,7 +78,7 @@ sock.logout(msg?: string): Promise<void>
   The message of the error in `lastDisconnect`; defaults to "Intentional Logout"
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L119)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L119)</div>
 
 ### connect
 
@@ -105,7 +105,7 @@ await sock.connect()
 await caughtUp
 ```
 
-<div className="ref-links">[Wait for a state](/concepts/connection#wait-for-a-state) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L86)</div>
+<div className="ref-links">[Wait for a state](/concepts/connection#wait-for-a-state) [Two ways to run a socket](/concepts/connection#two-ways-to-run-a-socket) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L86)</div>
 
 ### disconnect
 
@@ -120,7 +120,7 @@ sock.disconnect(error?: Error): Promise<void>
   Reported in `lastDisconnect`; defaults to a `Boom` 428 "Disconnected"
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L94)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L94)</div>
 
 ### waitForConnectionUpdate
 
@@ -147,7 +147,7 @@ sock.waitForConnectionUpdate(
 await sock.waitForConnectionUpdate(async ({ connection }) => connection === 'open')
 ```
 
-<div className="ref-links">[Wait for a state](/concepts/connection#wait-for-a-state) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L155)</div>
+<div className="ref-links">[Wait for a state](/concepts/connection#wait-for-a-state) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L155)</div>
 
 ### getStatus
 
@@ -159,7 +159,7 @@ sock.getStatus(): SocketStatus
 
 **Returns** the current status
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L74)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L74)</div>
 
 ### destroy
 
@@ -178,7 +178,7 @@ sock.destroy(error?: Error): Promise<void>
 await sock.destroy()
 ```
 
-<div className="ref-links">[SQLite sessions](/authentication/session-management#sqlite-sessions) [SQLite](/authentication/sql-auth-store#sqlite) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L102)</div>
+<div className="ref-links">[SQLite sessions](/authentication/session-management#sqlite-sessions) [SQLite](/authentication/sql-auth-store#sqlite) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L102)</div>
 
 ### end
 
@@ -194,7 +194,7 @@ sock.end(error: Error | undefined): Promise<void>
   Reported in `lastDisconnect`; pass `undefined` for an intentional close
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L111)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L111)</div>
 
 ### waitForSocketOpen
 
@@ -207,7 +207,7 @@ sock.waitForSocketOpen(): Promise<void>
 
 **Throws** `Boom` 428 if the WebSocket is closed or closes while waiting
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L166)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L166)</div>
 
 ### registerSocketEndHandler
 
@@ -222,11 +222,17 @@ sock.registerSocketEndHandler(handler: SocketEndHandler): void
   The clean-up to run
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L174)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L174)</div>
 
 ### registerConnectionEndHandler
 
 Runs a handler every time a connection ends, before `connection: 'close'` is emitted.
+Inside the handler, `end()`, `destroy()` and `disconnect()` can return before the connection has finished closing.
+
+With `autoConnect: false`, work that a finished handler left running, such as a timer, can call them while other
+connection-end handlers still run. These calls wait until the close is done, but for at most 10 seconds, and not if
+the socket is already being destroyed. An end handler can wait for that work, so the close may finish afterwards.
+The 10 seconds also apply to later calls from anything the handler started, such as a new connection.
 
 ```ts
 sock.registerConnectionEndHandler(handler: SocketEndHandler): void
@@ -236,7 +242,7 @@ sock.registerConnectionEndHandler(handler: SocketEndHandler): void
   The clean-up to run
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L181)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L187)</div>
 
 ### fetchAccountReachoutTimelock
 
@@ -256,7 +262,7 @@ if (lock.isActive) {
 }
 ```
 
-<div className="ref-links">[Check for a time lock](/features/account-limits#check-for-a-time-lock) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L189)</div>
+<div className="ref-links">[Check for a time lock](/features/account-limits#check-for-a-time-lock) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L195)</div>
 
 ### fetchNewChatMessageCap
 
@@ -272,7 +278,7 @@ sock.fetchNewChatMessageCap(): Promise<NewChatMessageCapInfo>
 const quota = getNewChatQuota(await sock.fetchNewChatMessageCap())
 ```
 
-<div className="ref-links">[Check the quota of new chats](/features/account-limits#check-the-quota-of-new-chats) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L196)</div>
+<div className="ref-links">[Check the quota of new chats](/features/account-limits#check-the-quota-of-new-chats) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L202)</div>
 
 ### fetchNewChatThreadCap
 
@@ -288,7 +294,7 @@ What WhatsApp leaves empty is missing
 
 **Throws** `Boom` 502 if the answer is empty
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L206)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L212)</div>
 
 ### onUnexpectedError
 
@@ -306,7 +312,7 @@ sock.onUnexpectedError(err: Error | Boom, msg: string): void
   What was being done
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L214)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L220)</div>
 
 ## Properties
 
@@ -379,7 +385,7 @@ sock.ev.on('message-capping.update', info => {
 })
 ```
 
-<div className="ref-links">[Check the quota of new chats](/features/account-limits#check-the-quota-of-new-chats) [Watch for changes](/features/account-limits#watch-for-changes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/new-chat-quota.ts#L18)</div>
+<div className="ref-links">[Check the quota of new chats](/features/account-limits#check-the-quota-of-new-chats) [Watch for changes](/features/account-limits#watch-for-changes) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Utils/new-chat-quota.ts#L18)</div>
 
 ## Types
 
@@ -405,7 +411,7 @@ reported as `loggedOut`. Without a `code`, anything else is `connectionLost`.
 | `forbidden` | `403` | WhatsApp refused the account, for example because it is banned. Reconnecting doesn't help. |
 | `unavailableService` | `503` | WhatsApp is temporarily unavailable. Try again later. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/index.ts#L64)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/index.ts#L64)</div>
 
 ### LoginFailure
 
@@ -443,7 +449,7 @@ What WhatsApp said when it refused a login.
   The text of that notice.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LoginFailure.ts#L23)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LoginFailure.ts#L23)</div>
 
 ### LoginFailureKind
 
@@ -469,7 +475,7 @@ type LoginFailureKind =
   | 'unknown'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/LoginFailure.ts#L12)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/LoginFailure.ts#L12)</div>
 
 ### SocketEndHandler
 
@@ -479,7 +485,7 @@ Runs when a connection or the socket ends. `error` is what ended it.
 type SocketEndHandler = (error: Error | undefined) => void | Promise<void>
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L21)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/connection.ts#L21)</div>
 
 ### SyncState
 
@@ -492,7 +498,7 @@ How far the socket is with catching up after it connects.
 | `Syncing` | `2` | The initial app state sync (history, etc.) is in progress. Buffering continues. |
 | `Online` | `3` | Initial sync is complete, or was skipped. The socket is fully operational and events are processed in real-time. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L6)</div>
 
 ### WAConnectionState
 
@@ -502,7 +508,7 @@ Whether the connection is open, being made or closed.
 type WAConnectionState = 'open' | 'connecting' | 'close'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L18)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L18)</div>
 
 ### SocketStatus
 
@@ -526,7 +532,7 @@ type SocketStatus =
   | 'destroyed'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L30)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L30)</div>
 
 ### DisconnectInitiator
 
@@ -536,7 +542,7 @@ Who ended a connection: this process, the WhatsApp server, or the network/WebSoc
 type DisconnectInitiator = 'local' | 'server' | 'transport'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L33)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L33)</div>
 
 ### ConnectionState
 
@@ -608,7 +614,7 @@ The state of the connection. `connection.update` carries the parts that changed.
   (`passkey_prologue_request`). Baileys cannot complete the passkey handshake yet.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L36)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L36)</div>
 
 ### ReachoutTimelockState
 
@@ -626,7 +632,7 @@ A restriction that stops the account from messaging people it hasn't chatted wit
   Why the account was restricted.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L87)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L87)</div>
 
 ### ReachoutTimelockEnforcementType
 
@@ -653,7 +659,7 @@ Why WhatsApp restricted an account.
 | `DEFAULT` | `'DEFAULT'` | No specific reason. Also the value when there is no restriction. |
 | `WEB_COMPANION_ONLY` | `'WEB_COMPANION_ONLY'` | Only linked devices are restricted. The phone isn't. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L97)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L97)</div>
 
 ### NewChatMessageCappingStatusType
 
@@ -666,7 +672,7 @@ How close the account is to its limit of messages in new chats.
 | `SECOND_WARNING` | `'SECOND_WARNING'` | WhatsApp gave the second warning. |
 | `CAPPED` | `'CAPPED'` | The limit is reached. New chats have to wait for the next cycle. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L137)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L137)</div>
 
 ### NewChatMessageCappingMVStatusType
 
@@ -679,7 +685,7 @@ The status of what WhatsApp calls the `MV` upgrade, which can raise the limit.
 | `ACTIVE` | `'ACTIVE'` | The account has the upgrade. |
 | `ACTIVE_UPGRADE_AVAILABLE` | `'ACTIVE_UPGRADE_AVAILABLE'` | The account has the upgrade, and a higher one is available. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L149)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L149)</div>
 
 ### NewChatMessageCappingOTEStatusType
 
@@ -692,7 +698,7 @@ Whether the account can ask WhatsApp for more messages in this cycle. WhatsApp c
 | `ACTIVE_IN_CURRENT_CYCLE` | `'ACTIVE_IN_CURRENT_CYCLE'` | The account got more messages for this cycle. |
 | `EXHAUSTED` | `'EXHAUSTED'` | The account has used the extra messages. |
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L161)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L161)</div>
 
 ### NewChatMessageCapInfo
 
@@ -731,7 +737,7 @@ The numbers come from WhatsApp unchanged and can be negative. Use `getNewChatQuo
   How close the account is to the limit.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L176)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L176)</div>
 
 ### NewChatThreadCapInfo
 
@@ -747,7 +753,7 @@ type NewChatThreadCapInfo = NewChatMessageCapInfo & {
   The subscription that raises the limit, if there is one.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L196)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L196)</div>
 
 ### NewChatQuota
 
@@ -777,4 +783,4 @@ A limit for new chats, ready to use. `getNewChatQuota` returns it, and counts in
   When the cycle ends.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/State.ts#L207)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/State.ts#L207)</div>

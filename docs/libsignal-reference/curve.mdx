@@ -31,7 +31,7 @@ function generateKeyPair(): KeyPair
 const alice = generateKeyPair()
 ```
 
-<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/curve.ts#L30)</div>
+<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/curve.ts#L30)</div>
 
 ### getPublicKey()
 
@@ -41,7 +41,7 @@ The X25519 public key (33 bytes, 0x05-prefixed) for a private key.
 function getPublicKey(privateKey: Uint8Array): Uint8Array
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/curve.ts#L36)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/curve.ts#L36)</div>
 
 ### calculateAgreement()
 
@@ -55,7 +55,7 @@ function calculateAgreement(publicKey: Uint8Array, privateKey: Uint8Array): Uint
 const secret = calculateAgreement(bob.pubKey, alice.privKey)
 ```
 
-<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/curve.ts#L45)</div>
+<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/curve.ts#L45)</div>
 
 ### calculateSignature()
 
@@ -69,7 +69,7 @@ function calculateSignature(privateKey: Uint8Array, message: Uint8Array): Uint8A
 const signature = calculateSignature(alice.privKey, text)
 ```
 
-<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/curve.ts#L49)</div>
+<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/curve.ts#L49)</div>
 
 ### verifySignature()
 
@@ -88,4 +88,4 @@ function verifySignature(
 verifySignature(alice.pubKey, text, signature)
 ```
 
-<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/libsignal/src/curve.ts#L56)</div>
+<div className="ref-links">[Keys](/core/usage#keys) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/libsignal/src/curve.ts#L56)</div>

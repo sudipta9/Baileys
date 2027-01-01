@@ -79,7 +79,7 @@ const group = await sock.groupCreate('Book club', ['15551234567@s.whatsapp.net']
 await sock.sendMessage(group.id, { text: 'Welcome!' })
 ```
 
-<div className="ref-links">[Create a group](/features/groups#create-a-group) [Who can share history](/features/group-history#who-can-share-history) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L166)</div>
+<div className="ref-links">[Create a group](/features/groups#create-a-group) [Who can share history](/features/group-history#who-can-share-history) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L166)</div>
 
 ### groupMetadata
 
@@ -100,7 +100,7 @@ sock.groupMetadata(jid: string): Promise<GroupMetadata>
 const { subject, participants } = await sock.groupMetadata('120363000000000000@g.us')
 ```
 
-<div className="ref-links">[cachedGroupMetadata](/concepts/message-delivery#cachedgroupmetadata) [Read group info](/features/groups#read-group-info) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L135)</div>
+<div className="ref-links">[cachedGroupMetadata](/concepts/message-delivery#cachedgroupmetadata) [Read group info](/features/groups#read-group-info) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L135)</div>
 
 ### groupFetchAllParticipating
 
@@ -117,7 +117,7 @@ const response = await sock.groupFetchAllParticipating()
 console.log(response)
 ```
 
-<div className="ref-links">[List all your groups](/features/groups#list-all-your-groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L150)</div>
+<div className="ref-links">[List all your groups](/features/groups#list-all-your-groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L150)</div>
 
 ### groupParticipantsUpdate
 
@@ -151,7 +151,7 @@ const results = await sock.groupParticipantsUpdate(groupJid, [userJid], 'add')
 const failed = results.filter(({ status }) => status !== '200')
 ```
 
-<div className="ref-links">[Add, remove, promote, or demote participants](/features/groups#add-remove-promote-or-demote-participants) [Invite someone you can't add](/features/group-invites#invite-someone-you-cant-add) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L206)</div>
+<div className="ref-links">[Add, remove, promote, or demote participants](/features/groups#add-remove-promote-or-demote-participants) [Invite someone you can't add](/features/group-invites#invite-someone-you-cant-add) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L206)</div>
 
 ### groupUpdateSubject
 
@@ -175,7 +175,7 @@ await sock.groupUpdateSubject(jid, 'New Subject!')
 await sock.groupUpdateDescription(jid, 'New Description!')
 ```
 
-<div className="ref-links">[Update the group subject and description](/features/groups#update-the-group-subject-and-description) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L181)</div>
+<div className="ref-links">[Update the group subject and description](/features/groups#update-the-group-subject-and-description) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L181)</div>
 
 ### groupUpdateDescription
 
@@ -199,7 +199,7 @@ await sock.groupUpdateSubject(jid, 'New Subject!')
 await sock.groupUpdateDescription(jid, 'New Description!')
 ```
 
-<div className="ref-links">[Update the group subject and description](/features/groups#update-the-group-subject-and-description) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L189)</div>
+<div className="ref-links">[Update the group subject and description](/features/groups#update-the-group-subject-and-description) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L189)</div>
 
 ### groupSettingUpdate
 
@@ -221,7 +221,7 @@ sock.groupSettingUpdate(jid: string, setting: GroupSetting): Promise<void>
 await sock.groupSettingUpdate(jid, 'announcement')
 ```
 
-<div className="ref-links">[Change group settings](/features/groups#change-group-settings) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L301)</div>
+<div className="ref-links">[Change group settings](/features/groups#change-group-settings) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L301)</div>
 
 ### groupInviteCode
 
@@ -244,7 +244,7 @@ console.log('group code: ' + code)
 const link = 'https://chat.whatsapp.com/' + code
 ```
 
-<div className="ref-links">[Get the invite code](/features/group-invites#get-the-invite-code) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L240)</div>
+<div className="ref-links">[Get the invite code](/features/group-invites#get-the-invite-code) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L240)</div>
 
 ### groupRevokeInvite
 
@@ -265,7 +265,7 @@ const code = await sock.groupRevokeInvite(jid)
 console.log('New group code: ' + code)
 ```
 
-<div className="ref-links">[Revoke the invite code](/features/group-invites#revoke-the-invite-code) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L248)</div>
+<div className="ref-links">[Revoke the invite code](/features/group-invites#revoke-the-invite-code) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L248)</div>
 
 ### groupGetInviteInfo
 
@@ -286,7 +286,7 @@ const response = await sock.groupGetInviteInfo(code)
 console.log(response.subject, response.size)
 ```
 
-<div className="ref-links">[Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L264)</div>
+<div className="ref-links">[Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L264)</div>
 
 ### groupJoinByCode
 
@@ -307,7 +307,7 @@ const { jid, outcome } = await sock.groupJoinByCode(code)
 if (outcome === 'pending') console.log('an admin of', jid, 'has to approve you first')
 ```
 
-<div className="ref-links">[Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L78)</div>
+<div className="ref-links">[Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L78)</div>
 
 ### groupLeave
 
@@ -326,7 +326,7 @@ sock.groupLeave(id: string): Promise<void>
 await sock.groupLeave(jid)
 ```
 
-<div className="ref-links">[Leave a group](/features/groups#leave-a-group) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L173)</div>
+<div className="ref-links">[Leave a group](/features/groups#leave-a-group) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L173)</div>
 
 ### groupRequestParticipantsList
 
@@ -347,7 +347,7 @@ const response = await sock.groupRequestParticipantsList(jid)
 console.log(response)
 ```
 
-<div className="ref-links">[List pending join requests](/features/group-invites#list-pending-join-requests) [Approve or reject requests](/features/group-invites#approve-or-reject-requests) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L218)</div>
+<div className="ref-links">[List pending join requests](/features/group-invites#list-pending-join-requests) [Approve or reject requests](/features/group-invites#approve-or-reject-requests) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L218)</div>
 
 ### groupRequestParticipantsUpdate
 
@@ -383,7 +383,7 @@ const results = await sock.groupRequestParticipantsUpdate(
 )
 ```
 
-<div className="ref-links">[Approve or reject requests](/features/group-invites#approve-or-reject-requests) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L228)</div>
+<div className="ref-links">[Approve or reject requests](/features/group-invites#approve-or-reject-requests) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L228)</div>
 
 ### groupToggleEphemeral
 
@@ -405,7 +405,7 @@ sock.groupToggleEphemeral(jid: string, ephemeralExpiration: number): Promise<voi
 await sock.groupToggleEphemeral(jid, 86400)
 ```
 
-<div className="ref-links">[In a group](/messaging/disappearing-messages#in-a-group) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L293)</div>
+<div className="ref-links">[In a group](/messaging/disappearing-messages#in-a-group) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L293)</div>
 
 ### groupMemberAddMode
 
@@ -433,7 +433,7 @@ await sock.groupMemberAddMode(
 )
 ```
 
-<div className="ref-links">[Change who can add members](/features/groups#change-who-can-add-members) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L309)</div>
+<div className="ref-links">[Change who can add members](/features/groups#change-who-can-add-members) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L309)</div>
 
 ### groupJoinApprovalMode
 
@@ -455,7 +455,7 @@ sock.groupJoinApprovalMode(jid: string, mode: 'on' | 'off'): Promise<void>
 await sock.groupJoinApprovalMode(jid, 'on') // or 'off'
 ```
 
-<div className="ref-links">[Turn join approval on or off](/features/group-invites#turn-join-approval-on-or-off) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L317)</div>
+<div className="ref-links">[Turn join approval on or off](/features/group-invites#turn-join-approval-on-or-off) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L317)</div>
 
 ### groupMemberLinkMode
 
@@ -478,7 +478,7 @@ await sock.groupMemberLinkMode(jid, 'admin_link') // or 'all_member_link'
 await sock.groupRestrictForwarded(jid, true) // or false
 ```
 
-<div className="ref-links">[Change who can share the invite link](/features/groups#change-who-can-share-the-invite-link) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L64)</div>
+<div className="ref-links">[Change who can share the invite link](/features/groups#change-who-can-share-the-invite-link) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L64)</div>
 
 ### groupRestrictForwarded
 
@@ -501,7 +501,7 @@ await sock.groupMemberLinkMode(jid, 'admin_link') // or 'all_member_link'
 await sock.groupRestrictForwarded(jid, true) // or false
 ```
 
-<div className="ref-links">[Change who can share the invite link](/features/groups#change-who-can-share-the-invite-link) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L71)</div>
+<div className="ref-links">[Change who can share the invite link](/features/groups#change-who-can-share-the-invite-link) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L71)</div>
 
 ### groupJoinByInvite
 
@@ -528,7 +528,7 @@ sock.groupJoinByInvite(
 const { outcome } = await sock.groupJoinByInvite(invite, msg.key)
 ```
 
-<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L86)</div>
+<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L86)</div>
 
 ### groupInvitePicture
 
@@ -556,7 +556,7 @@ const info = await sock.groupGetInviteInfo(code)
 const url = await sock.groupInvitePicture({ jid: info.id, code }) // or 'image' as the second argument
 ```
 
-<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L94)</div>
+<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Join with a code](/features/group-invites#join-with-a-code) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L94)</div>
 
 ### groupGetInviteInfoV4
 
@@ -583,7 +583,7 @@ sock.groupGetInviteInfoV4(
 const info = await sock.groupGetInviteInfoV4(invite, inviter)
 ```
 
-<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L103)</div>
+<div className="ref-links">[Answer an invite card](/features/group-invites#answer-an-invite-card) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L103)</div>
 
 ### groupMembershipRequests
 
@@ -606,7 +606,7 @@ for (const { jid: member, addedBy, method, requestTime } of requests) {
 }
 ```
 
-<div className="ref-links">[List pending join requests](/features/group-invites#list-pending-join-requests) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L110)</div>
+<div className="ref-links">[List pending join requests](/features/group-invites#list-pending-join-requests) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L110)</div>
 
 ### groupCancelMembershipRequests
 
@@ -634,7 +634,7 @@ const results = await sock.groupCancelMembershipRequests(jid, [sock.user!.lid!])
 console.log(results[0]?.status) // '200' when it worked
 ```
 
-<div className="ref-links">[Withdraw a request](/features/group-invites#withdraw-a-request) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L118)</div>
+<div className="ref-links">[Withdraw a request](/features/group-invites#withdraw-a-request) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L118)</div>
 
 ### groupMetadataBatch
 
@@ -655,7 +655,7 @@ const { groups, errors, truncated, missing } = await sock.groupMetadataBatch([ji
 console.log(groups[jidA]?.subject)
 ```
 
-<div className="ref-links">[Query several groups at once](/features/groups#query-several-groups-at-once) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L143)</div>
+<div className="ref-links">[Query several groups at once](/features/groups#query-several-groups-at-once) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L143)</div>
 
 ### groupAcceptInvite
 
@@ -671,7 +671,7 @@ sock.groupAcceptInvite(code: string): Promise<string | undefined>
 
 **Returns** the group's JID. If the group approves new members, you aren't in it until an admin accepts
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L256)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L256)</div>
 
 ### groupAcceptInviteV4
 
@@ -694,7 +694,7 @@ sock.groupAcceptInviteV4(
 
 **Returns** the group's JID
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L273)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L273)</div>
 
 ### groupRevokeInviteV4
 
@@ -714,7 +714,7 @@ sock.groupRevokeInviteV4(groupJid: string, invitedJid: string): Promise<boolean>
 
 **Returns** whether it was cancelled
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L285)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L285)</div>
 
 ### groupMemberShareHistoryMode
 
@@ -739,7 +739,7 @@ sock.groupMemberShareHistoryMode(
 await sock.groupMemberShareHistoryMode(jid, 'admin_share')
 ```
 
-<div className="ref-links">[Who can share history](/features/group-history#who-can-share-history) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L325)</div>
+<div className="ref-links">[Who can share history](/features/group-history#who-can-share-history) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L325)</div>
 
 ### groupAllowAdminReports
 
@@ -761,7 +761,7 @@ sock.groupAllowAdminReports(jid: string, allow: boolean): Promise<void>
 await sock.groupAllowAdminReports(jid, true) // or false
 ```
 
-<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L333)</div>
+<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L333)</div>
 
 ### groupFetchAdminReports
 
@@ -784,7 +784,7 @@ const reports = await sock.groupFetchAdminReports(jid)
 // [{ messageId, reporters: [{ jid, timestamp }] }]
 ```
 
-<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L341)</div>
+<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L341)</div>
 
 ### groupReportMessageToAdmins
 
@@ -809,7 +809,7 @@ const reports = await sock.groupFetchAdminReports(jid)
 // [{ messageId, reporters: [{ jid, timestamp }] }]
 ```
 
-<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L349)</div>
+<div className="ref-links">[Allow reports to group admins](/features/groups#allow-reports-to-group-admins) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L349)</div>
 
 ### updateMemberLabel
 
@@ -841,7 +841,7 @@ sock.updateMemberLabel(
 await sock.updateMemberLabel(jid, 'Moderator')
 ```
 
-<div className="ref-links">[Member tags](/features/groups#member-tags) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L359)</div>
+<div className="ref-links">[Member tags](/features/groups#member-tags) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L359)</div>
 
 ## Types
 
@@ -891,10 +891,12 @@ type GroupParticipant = Contact & {
 </ResponseField>
 
 <ResponseField name="reason" type="string">
-  Reason for the addition or removal, when supplied.
+  How this member joined, or why they were removed, if WhatsApp says so. Joins: `'invite'` (invite link), `'accept'`
+  (accepted a private invite), `'linked_group_join'` (through the community), and `'auto_add'`, `'invite_auto_add'`,
+  `'general_chat_auto_add'`, `'default_sub_group_admin_add'` or `'default_sub_group_promote'` (added by WhatsApp).
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L6)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L6)</div>
 
 ### ParticipantAction
 
@@ -904,7 +906,7 @@ What happened to members of a group. `'modify'` means someone changed their numb
 type ParticipantAction = 'add' | 'remove' | 'promote' | 'demote' | 'modify'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L30)</div>
 
 ### GroupMemberShareHistoryMode
 
@@ -918,7 +920,7 @@ type GroupMemberShareHistoryMode =
   | 'all_member_share_toggle_on'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L32)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L36)</div>
 
 ### RequestJoinAction
 
@@ -928,7 +930,7 @@ What happened to a request to join a group.
 type RequestJoinAction = 'created' | 'revoked' | 'rejected'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L35)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L39)</div>
 
 ### RequestJoinMethod
 
@@ -942,7 +944,7 @@ type RequestJoinMethod =
   | undefined
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L38)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L42)</div>
 
 ### GroupMetadata
 
@@ -1164,7 +1166,7 @@ Everything about a group: its name, settings and members.
   The username of `author`.
 </ResponseField>
 
-<div className="ref-links">[Groups](/features/groups) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L45)</div>
+<div className="ref-links">[Groups](/features/groups) [Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L49)</div>
 
 ### GroupAdminReport
 
@@ -1188,7 +1190,7 @@ A message reported to group admins, with the members who reported it.
   </Expandable>
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L163)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L167)</div>
 
 ### MemberLabelOptions
 
@@ -1199,7 +1201,7 @@ Settings sent along with your own label in a group.
   so leaving it out turns the badge off. WhatsApp Web ignores it.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L176)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L180)</div>
 
 ### GroupCreateOptions
 
@@ -1238,7 +1240,7 @@ Settings for a new group.
   WA Web always sends it and defaults to `all_member_share`; Baileys only sends it when set.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L185)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L189)</div>
 
 ### WAGroupCreateResponse
 
@@ -1256,7 +1258,7 @@ WhatsApp's old answer to creating a group. Baileys doesn't use it: `groupCreate(
   The result for each member.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L211)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L215)</div>
 
 ### GroupModificationResponse
 
@@ -1270,7 +1272,7 @@ WhatsApp's old answer to changing a group. Baileys doesn't use it.
   The result for each member.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L221)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L225)</div>
 
 ### GroupJoinResult
 
@@ -1284,7 +1286,7 @@ Whether WhatsApp admitted this account or sent a request to the admins.
   Pending requests still need approval.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L229)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L233)</div>
 
 ### GroupMembershipRequest
 
@@ -1326,7 +1328,7 @@ A pending application and the person who submitted it.
   When the request was made, in Unix seconds.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L237)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L241)</div>
 
 ### GroupBatchMetadataResult
 
@@ -1368,7 +1370,7 @@ Results of one group metadata query, separated by what WhatsApp returned.
   Requested JIDs missing from the response.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L259)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L263)</div>
 
 ### GroupMemberLinkMode
 
@@ -1378,7 +1380,7 @@ Who can share a group's invite link.
 type GroupMemberLinkMode = 'all_member_link' | 'admin_link'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L281)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L285)</div>
 
 ### GroupInvitePictureSource
 
@@ -1406,7 +1408,7 @@ type GroupInvitePictureSource =
   JID of the person who sent the invitation.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L284)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L288)</div>
 
 ### JoinRequestResult
 
@@ -1420,7 +1422,7 @@ What happened to one person in a group or community request.
   The person's JID.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L18)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L18)</div>
 
 ### ParticipantUpdateResult
 
@@ -1451,7 +1453,7 @@ type ParticipantUpdateResult = JoinRequestResult & {
   Error returned on the membership request itself.
 </ResponseField>
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L26)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L26)</div>
 
 ### JoinRequest
 
@@ -1461,7 +1463,7 @@ Someone waiting to join: their `jid`, `request_method`, `request_time` and other
 type JoinRequest = { [key: string]: string }
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L38)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L38)</div>
 
 ### GroupSetting
 
@@ -1475,4 +1477,4 @@ Who can send messages, or edit the group info:
 type GroupSetting = 'announcement' | 'not_announcement' | 'locked' | 'unlocked'
 ```
 
-<div className="ref-links">[Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L47)</div>
+<div className="ref-links">[Source](https://github.com/sudipta9/Baileys/blob/master/packages/baileys/src/Types/WASocket/groups.ts#L47)</div>
